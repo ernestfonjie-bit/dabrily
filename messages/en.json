@@ -1,0 +1,449 @@
+{
+  "nav": {
+    "services": "Services",
+    "about": "About",
+    "caseStudies": "Case Studies",
+    "blog": "Blog",
+    "signUp": "Sign Up",
+    "bookDemo": "Book a Demo",
+    "toggleLang": "FR",
+    "mobileMenu": "Open menu",
+    "mobileMenuClose": "Close menu"
+  },
+  "hero": {
+    "headline": "Your business, always available.",
+    "subheadline": "AI receptionist, marketing automation, social media & SEO for Ontario & Québec small businesses.",
+    "cta1": "Book a Free Demo",
+    "cta2": "Watch How It Works",
+    "badge": "Ontario & Québec",
+    "available": "Available 24/7"
+  },
+  "proofStrip": {
+    "items": ["24/7 Availability", "Ontario & Québec", "AI Receptionist", "Marketing Automation", "SEO & Local Search", "Social Media", "Bilingual Service", "PHIPA Compliant", "CASL Compliant", "Law 25 Ready"]
+  },
+  "problemSolution": {
+    "label": "The Problem & Solution",
+    "heading": "Stop losing customers to missed calls.",
+    "problem": {
+      "title": "The problem",
+      "body": "Every missed call, unanswered email, and invisible listing costs you a customer. As a small business owner, you can't be everywhere at once.",
+      "counterLabel": "Leads lost today"
+    },
+    "solution": {
+      "title": "The Dabrily solution",
+      "body": "Dabrily deploys AI tools that work 24/7 — answering calls, nurturing leads, managing your online presence, so you can focus on what you do best.",
+      "counterLabel": "Leads captured"
+    }
+  },
+  "services": {
+    "sectionLabel": "What We Do",
+    "heading": "Four services. One system.",
+    "subheading": "Everything your business needs to never miss a customer again.",
+    "learnMore": "Learn more",
+    "items": [
+      {
+        "id": "ai-receptionist",
+        "title": "AI Receptionist",
+        "description": "Answers every call 24/7, books appointments, handles FAQs and routes urgent calls — in English and French.",
+        "color": "primary"
+      },
+      {
+        "id": "marketing-automation",
+        "title": "Marketing Automation",
+        "description": "Automated follow-up sequences, lead nurture campaigns and CASL-compliant email marketing that works while you sleep.",
+        "color": "accent"
+      },
+      {
+        "id": "social-media",
+        "title": "Social Media & Content",
+        "description": "Full-service content production and publishing across Facebook, Instagram, TikTok, LinkedIn and X — original and on-brand.",
+        "color": "secondary"
+      },
+      {
+        "id": "seo",
+        "title": "SEO & Local Search",
+        "description": "Google Business Profile, citation building, bilingual keyword strategy and review generation to dominate local search.",
+        "color": "purple"
+      }
+    ]
+  },
+  "howItWorks": {
+    "sectionLabel": "The Process",
+    "heading": "Up and running in days, not months.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Book a free demo",
+        "description": "Tell us about your business in a 20-minute call. We'll identify exactly which services will make the biggest impact."
+      },
+      {
+        "number": "02",
+        "title": "We handle the setup",
+        "description": "Our team configures everything — AI scripts, CRM flows, social calendars, SEO profiles — tailored to your business."
+      },
+      {
+        "number": "03",
+        "title": "Your business grows",
+        "description": "Sit back and watch leads roll in. Monthly reports keep you informed. We keep optimising. You keep growing."
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      { "value": "24", "suffix": "/7", "label": "Always Available" },
+      { "value": "4", "suffix": "", "label": "Service Lines" },
+      { "value": "2", "suffix": "", "label": "Provinces Served" }
+    ]
+  },
+  "testimonials": {
+    "sectionLabel": "Client Stories",
+    "heading": "Businesses that never miss a beat.",
+    "items": [
+      {
+        "quote": "Since switching to Dabrily's AI receptionist, we haven't missed a single after-hours booking. Our patient intake went up 40% in the first month.",
+        "name": "Dr. M. Tremblay",
+        "business": "Dental Clinic",
+        "province": "QC"
+      },
+      {
+        "quote": "The marketing automation takes a huge load off my plate. Every new inquiry gets followed up automatically, and we've seen a real jump in show rates.",
+        "name": "Sarah K.",
+        "business": "Hair Salon & Spa",
+        "province": "ON"
+      },
+      {
+        "quote": "Our Google ranking went from page 3 to page 1 within 90 days. The bilingual SEO strategy made a real difference in our Montréal market.",
+        "name": "J. Okafor",
+        "business": "Law Office",
+        "province": "QC"
+      }
+    ]
+  },
+  "signUpStrip": {
+    "heading": "Ready to get started?",
+    "subheading": "Sign up in under 2 minutes. No credit card required.",
+    "cta": "Create Your Free Account"
+  },
+  "ctaBanner": {
+    "heading": "Stop losing customers to missed calls.",
+    "subheading": "Book your free 20-minute discovery call today. No commitment, no pressure.",
+    "cta": "Book Your Free 20-Minute Demo"
+  },
+  "footer": {
+    "tagline": "Your business, always available.",
+    "servicesTitle": "Services",
+    "companyTitle": "Company",
+    "legalTitle": "Legal",
+    "copyright": "© 2025 Dabrily. Ontario & Québec, Canada",
+    "services": ["AI Receptionist", "Marketing Automation", "Social Media & Content", "SEO & Local Search"],
+    "company": ["About", "Case Studies", "Blog", "Contact"],
+    "legal": ["Privacy Policy", "Terms of Service", "Cookie Policy"],
+    "compliance": "PIPEDA · Law 25 · CASL · PHIPA"
+  },
+  "cookieBanner": {
+    "message": "We use cookies to improve your experience. Necessary cookies are always active.",
+    "necessary": "Necessary",
+    "analytics": "Analytics",
+    "marketing": "Marketing",
+    "accept": "Accept All",
+    "decline": "Necessary Only",
+    "learnMore": "Cookie Policy"
+  },
+  "servicesPage": {
+    "hero": {
+      "label": "What We Offer",
+      "heading": "AI-powered services built for Ontario & Québec businesses.",
+      "subheading": "Four fully managed services that work together to fill your calendar and grow your reputation."
+    },
+    "services": [
+      {
+        "id": "ai-receptionist",
+        "title": "AI Receptionist",
+        "tagline": "Never miss another call. Ever.",
+        "description": "Dabrily's AI Receptionist answers every inbound call — 24 hours a day, 7 days a week — in a professional branded voice. It books appointments, handles frequently asked questions, routes urgent calls to you, and sends automated SMS follow-ups. Fully bilingual in English and French, and PHIPA-compliant for Ontario healthcare clients.",
+        "features": [
+          "Instant answer in a professional branded voice",
+          "Live appointment booking with calendar sync",
+          "Custom FAQ scripts tailored to your business",
+          "Urgent call escalation to owner or on-call staff",
+          "Automated post-call SMS follow-up",
+          "Bilingual: English and French",
+          "PHIPA-compliant for medical & dental clients"
+        ],
+        "idealClient": "Dental & medical clinics, legal offices, restaurants, hair salons, HVAC & trades — any business that loses revenue when calls go unanswered.",
+        "color": "primary"
+      },
+      {
+        "id": "marketing-automation",
+        "title": "Marketing Automation",
+        "tagline": "Follow up with every lead. Automatically.",
+        "description": "Every inquiry your business receives triggers a personalised follow-up sequence. Dabrily deploys automated workflows via our marketing platform — welcome emails, nurture sequences, SMS re-engagement for no-shows, and re-engagement campaigns for dormant contacts. CASL-compliant opt-in management is built in from day one.",
+        "features": [
+          "Lead capture forms synced to your CRM automatically",
+          "Welcome + nurture email sequences",
+          "SMS follow-up for no-shows and cold leads",
+          "Re-engagement campaigns for dormant contacts",
+          "CASL-compliant double opt-in management",
+          "Monthly performance reporting"
+        ],
+        "idealClient": "Any business that receives online inquiries — salons, clinics, legal offices, fitness studios, and retail boutiques who lose leads to slow follow-up.",
+        "color": "accent"
+      },
+      {
+        "id": "social-media",
+        "title": "Social Media & Content Management",
+        "tagline": "A full content team, at a fraction of the cost.",
+        "description": "Dabrily handles your entire social media presence — strategy, content creation, scheduling, and community management. We produce original graphics, AI-assisted copy with human review, and publish across all major platforms on a monthly editorial calendar.",
+        "features": [
+          "Monthly content calendar with platform-specific strategy",
+          "Original branded graphics and visuals",
+          "AI-assisted copy with human quality review",
+          "Publishing to Facebook, Instagram, TikTok, LinkedIn & X",
+          "Community management and response handling",
+          "Monthly analytics report"
+        ],
+        "idealClient": "Restaurants, retail boutiques, salons & spas, fitness studios, and any local business that needs a consistent, professional social presence.",
+        "color": "secondary"
+      },
+      {
+        "id": "seo",
+        "title": "SEO & Local Search Visibility",
+        "tagline": "Be found first. In English and French.",
+        "description": "Dabrily manages your complete local digital footprint — Google Business Profile, citation building across 50+ directories, on-page SEO, review generation campaigns, and a bilingual keyword strategy for Québec. We make sure your business appears first when customers in Ontario and Québec search for your services.",
+        "features": [
+          "Google Business Profile setup and optimisation",
+          "Citation building across 50+ local directories",
+          "On-page SEO for your website",
+          "Review generation campaign (Google & industry platforms)",
+          "Bilingual keyword strategy (EN + FR for Québec)",
+          "Monthly ranking report and traffic overview"
+        ],
+        "idealClient": "Any local business in Ontario or Québec that needs to be found online — clinics, restaurants, trades, legal offices, wellness studios, and retailers.",
+        "color": "purple"
+      }
+    ],
+    "faq": {
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "How quickly can Dabrily get started?",
+          "answer": "Most clients are up and running within 5–7 business days of signing up. Your AI Receptionist is typically live within 48 hours of the onboarding call."
+        },
+        {
+          "question": "Is there a contract or minimum term?",
+          "answer": "We offer monthly retainers with no long-term lock-in. We earn your business every month."
+        },
+        {
+          "question": "Is the AI Receptionist really bilingual?",
+          "answer": "Yes. The AI Receptionist handles calls in both English and French, seamlessly switching based on the caller's language preference."
+        },
+        {
+          "question": "How does Dabrily handle CASL compliance?",
+          "answer": "Every email and SMS campaign uses double opt-in with timestamped consent records. CASL-compliant unsubscribe links appear in every commercial message."
+        },
+        {
+          "question": "What industries does Dabrily serve?",
+          "answer": "We serve a wide range of SMBs across Ontario and Québec — dental & medical clinics, legal offices, restaurants, salons & spas, HVAC & trades, retail, physiotherapy, and more."
+        },
+        {
+          "question": "Can I pick just one service, or do I need the full suite?",
+          "answer": "You can start with any single service and add more as your business grows. The Full Suite Bundle offers a discount when you combine all four."
+        }
+      ]
+    }
+  },
+  "aboutPage": {
+    "hero": {
+      "label": "Our Story",
+      "heading": "Built for businesses that deserve enterprise-grade tools.",
+      "subheading": "Dabrily was founded on a simple belief: that every small business owner deserves the same powerful automation tools as the biggest companies — without the enterprise price tag."
+    },
+    "founder": {
+      "name": "Ernest Fonjie",
+      "title": "Founder & CEO, Dabrily",
+      "story": "I started Dabrily because I kept watching great businesses lose customers to missed calls and slow follow-up — not because they didn't care, but because they simply couldn't be everywhere at once. A dentist in Mississauga losing a new patient because no one answered at 7pm. A restaurant owner in Montréal missing a reservation because they were in the kitchen. I built Dabrily to be the silent partner every small business owner needs — one that never sleeps, never misses a call, and always follows up. We serve Ontario and Québec because these are communities I know and care about. Our bilingual, compliance-first approach isn't an afterthought — it's the foundation."
+    },
+    "values": [
+      {
+        "title": "Accessibility",
+        "description": "Enterprise-grade AI tools should be available to every small business, not just Fortune 500 companies with seven-figure tech budgets."
+      },
+      {
+        "title": "Trust",
+        "description": "We handle your customers' data with the same care you do. PIPEDA, Law 25, CASL, PHIPA — compliance is non-negotiable."
+      },
+      {
+        "title": "Results",
+        "description": "We measure success by your growth. Monthly reporting, transparent metrics, and continuous optimisation — no hiding behind vanity stats."
+      }
+    ],
+    "regions": {
+      "heading": "Proudly Serving Ontario & Québec",
+      "ontario": {
+        "title": "Ontario",
+        "description": "From Toronto and the GTA to Ottawa, Brampton, Mississauga and beyond — we serve Ontario's diverse SMB community with PIPEDA and PHIPA-compliant services."
+      },
+      "quebec": {
+        "title": "Québec",
+        "description": "Montréal, Québec City and regional markets — bilingual AI, Law 25 compliance, and Bill 96-ready French-first services for Québec's unique regulatory environment."
+      }
+    },
+    "compliance": {
+      "heading": "Compliance You Can Count On",
+      "subheading": "We handle the regulatory complexity so you don't have to."
+    }
+  },
+  "caseStudiesPage": {
+    "hero": {
+      "label": "Client Results",
+      "heading": "Real outcomes. Real businesses.",
+      "subheading": "Illustrative scenarios based on the challenges we solve across Ontario and Québec industries."
+    },
+    "filters": ["All", "Dental & Medical", "Restaurant", "Salon & Spa", "Legal", "HVAC & Trades"],
+    "studies": [
+      {
+        "industry": "Dental & Medical",
+        "province": "ON",
+        "problem": "A family dental clinic in Mississauga was losing 8–12 after-hours booking requests per week because calls went to voicemail. Staff couldn't keep up with callback requests the next morning.",
+        "solution": "Deployed AI Receptionist + Marketing Automation. Calls answered 24/7, appointments booked directly into the clinic's calendar. No-show rate addressed with automated reminders.",
+        "outcome": "42% increase in new patient bookings in 60 days",
+        "services": ["AI Receptionist", "Marketing Automation"]
+      },
+      {
+        "industry": "Restaurant",
+        "province": "QC",
+        "problem": "A popular Montréal bistro had no consistent social media presence and was invisible on Google Maps. Weekend reservation calls were frequently missed during peak kitchen hours.",
+        "solution": "Deployed AI Receptionist + Social Media + SEO. French-language content strategy, Google Business Profile optimisation, and 24/7 call answering for reservations.",
+        "outcome": "Google ranking moved from page 4 to page 1 within 90 days",
+        "services": ["AI Receptionist", "Social Media & Content", "SEO & Local Search"]
+      },
+      {
+        "industry": "Salon & Spa",
+        "province": "ON",
+        "problem": "A hair salon in Ottawa had a 35% no-show rate for appointments, was losing walk-in traffic to competitors with stronger local SEO, and relied entirely on word-of-mouth for new clients.",
+        "solution": "Deployed AI Receptionist + Marketing Automation + SEO. Automated appointment reminders, local citation building, and re-engagement campaigns for lapsed clients.",
+        "outcome": "No-show rate dropped from 35% to 11% in 45 days",
+        "services": ["AI Receptionist", "Marketing Automation", "SEO & Local Search"]
+      },
+      {
+        "industry": "Legal",
+        "province": "ON",
+        "problem": "A boutique immigration law office in Toronto was losing potential clients who called after 5pm or on weekends — roughly 30% of all inbound inquiries — and had no follow-up system for web form submissions.",
+        "solution": "Full Suite deployment. AI Receptionist for after-hours intake, Marketing Automation for lead nurture, and an SEO strategy targeting Toronto immigration law keywords.",
+        "outcome": "30% more qualified consultations booked per month",
+        "services": ["AI Receptionist", "Marketing Automation", "SEO & Local Search", "Social Media & Content"]
+      }
+    ],
+    "disclaimer": "These scenarios are representative of the types of results Dabrily delivers. Specific outcomes vary by business, market, and service mix.",
+    "cta": {
+      "heading": "Ready to write your own success story?",
+      "button": "Book a Free Demo"
+    }
+  },
+  "blogPage": {
+    "hero": {
+      "label": "Insights",
+      "heading": "AI automation tips for Ontario & Québec businesses.",
+      "subheading": "Practical guides, industry news and growth strategies — in English and French."
+    },
+    "categories": ["All", "AI Receptionist", "Marketing Automation", "SEO", "Ontario Business", "Québec Business"],
+    "readMore": "Read article",
+    "subscribe": {
+      "heading": "Get free growth tips in your inbox.",
+      "subheading": "Join business owners across Ontario and Québec.",
+      "placeholder": "Your email address"
+    }
+  },
+  "bookDemoPage": {
+    "hero": {
+      "label": "Book a Demo",
+      "heading": "See Dabrily in action.",
+      "subheading": "Choose a time for your free 20-minute discovery call. We'll walk through your business needs and show you exactly how Dabrily can help."
+    },
+    "qualifier": {
+      "heading": "Tell us a little about your business",
+      "subheading": "Takes 60 seconds. Helps us prepare a relevant demo for you."
+    },
+    "expect": {
+      "heading": "What to expect",
+      "steps": [
+        {
+          "title": "20-minute call",
+          "description": "A focused conversation about your business — your industry, your biggest pain points, and your goals."
+        },
+        {
+          "title": "Live demo",
+          "description": "We'll show you exactly how the AI Receptionist, automation, and other services work for a business like yours."
+        },
+        {
+          "title": "Custom recommendation",
+          "description": "You'll leave with a clear picture of which services would have the biggest impact — and a no-pressure proposal."
+        }
+      ]
+    },
+    "faq": {
+      "heading": "Demo FAQ",
+      "items": [
+        {
+          "question": "Is there any cost to the demo?",
+          "answer": "No. The discovery call is completely free with no obligation to purchase."
+        },
+        {
+          "question": "Who will I be speaking with?",
+          "answer": "You'll speak directly with Ernest, Dabrily's founder, or a senior team member who understands your industry."
+        },
+        {
+          "question": "Can the call be in French?",
+          "answer": "Absolutely. We offer discovery calls in both English and French."
+        },
+        {
+          "question": "What should I prepare?",
+          "answer": "Nothing specific is required. If you have questions about your current tools or setup, have those handy. We'll handle the rest."
+        }
+      ]
+    }
+  },
+  "signUpPage": {
+    "hero": {
+      "label": "Get Started",
+      "heading": "Create your Dabrily account.",
+      "subheading": "Fill in the form below and we'll be in touch within 1 business day to get you set up."
+    },
+    "caslEn": "I consent to receiving commercial electronic messages from Dabrily about AI automation services for small businesses. I can unsubscribe at any time.",
+    "success": {
+      "heading": "You're all set!",
+      "message": "Thank you for signing up. We'll be in touch within 1 business day to get your account configured."
+    }
+  },
+  "contactPage": {
+    "hero": {
+      "label": "Get in Touch",
+      "heading": "We'd love to hear from you.",
+      "subheading": "Questions, partnership inquiries, or just want to say hello — our team responds within 1 business day."
+    },
+    "info": {
+      "email": "hello@dabrily.com",
+      "location": "Ontario, Canada",
+      "response": "Response within 1 business day"
+    }
+  },
+  "privacyPage": {
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: January 1, 2025"
+  },
+  "termsPage": {
+    "title": "Terms of Service",
+    "lastUpdated": "Last updated: January 1, 2025"
+  },
+  "cookiesPage": {
+    "title": "Cookie Policy",
+    "lastUpdated": "Last updated: January 1, 2025"
+  },
+  "compliance": {
+    "pipeda": "PIPEDA",
+    "law25": "Law 25",
+    "casl": "CASL",
+    "phipa": "PHIPA",
+    "bill96": "Bill 96"
+  }
+}

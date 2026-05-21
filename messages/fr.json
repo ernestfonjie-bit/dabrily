@@ -1,0 +1,449 @@
+{
+  "nav": {
+    "services": "Services",
+    "about": "À propos",
+    "caseStudies": "Études de cas",
+    "blog": "Blogue",
+    "signUp": "S'inscrire",
+    "bookDemo": "Réserver une démo",
+    "toggleLang": "EN",
+    "mobileMenu": "Ouvrir le menu",
+    "mobileMenuClose": "Fermer le menu"
+  },
+  "hero": {
+    "headline": "Votre entreprise, toujours disponible.",
+    "subheadline": "Réceptionniste IA, automatisation marketing, réseaux sociaux et référencement pour les PME de l'Ontario et du Québec.",
+    "cta1": "Réserver une démo gratuite",
+    "cta2": "Voir comment ça marche",
+    "badge": "Ontario & Québec",
+    "available": "Disponible 24h/24"
+  },
+  "proofStrip": {
+    "items": ["Disponible 24h/24", "Ontario & Québec", "Réceptionniste IA", "Automatisation marketing", "Référencement local", "Réseaux sociaux", "Service bilingue", "Conforme LPRPSP", "Conforme LCAP", "Loi 25 prête"]
+  },
+  "problemSolution": {
+    "label": "Le problème et la solution",
+    "heading": "Arrêtez de perdre des clients à cause des appels manqués.",
+    "problem": {
+      "title": "Le problème",
+      "body": "Chaque appel manqué, courriel sans réponse et fiche invisible vous coûte un client. En tant que propriétaire de PME, vous ne pouvez pas être partout à la fois.",
+      "counterLabel": "Prospects perdus aujourd'hui"
+    },
+    "solution": {
+      "title": "La solution Dabrily",
+      "body": "Dabrily déploie des outils IA qui travaillent 24h/24 — répondre aux appels, nourrir les prospects, gérer votre présence en ligne, pour que vous puissiez vous concentrer sur votre cœur de métier.",
+      "counterLabel": "Prospects capturés"
+    }
+  },
+  "services": {
+    "sectionLabel": "Ce que nous faisons",
+    "heading": "Quatre services. Un seul système.",
+    "subheading": "Tout ce dont votre entreprise a besoin pour ne plus jamais manquer un client.",
+    "learnMore": "En savoir plus",
+    "items": [
+      {
+        "id": "ai-receptionist",
+        "title": "Réceptionniste IA",
+        "description": "Répond à chaque appel 24h/24, réserve des rendez-vous, gère les FAQ et achemine les appels urgents — en anglais et en français.",
+        "color": "primary"
+      },
+      {
+        "id": "marketing-automation",
+        "title": "Automatisation marketing",
+        "description": "Séquences de suivi automatisées, campagnes de nurturing et marketing par courriel conforme au LCAP qui fonctionne pendant que vous dormez.",
+        "color": "accent"
+      },
+      {
+        "id": "social-media",
+        "title": "Réseaux sociaux & contenu",
+        "description": "Production et publication de contenu à service complet sur Facebook, Instagram, TikTok, LinkedIn et X — original et à votre image.",
+        "color": "secondary"
+      },
+      {
+        "id": "seo",
+        "title": "Référencement & visibilité locale",
+        "description": "Fiche Google, création de citations, stratégie de mots-clés bilingue et génération d'avis pour dominer la recherche locale.",
+        "color": "purple"
+      }
+    ]
+  },
+  "howItWorks": {
+    "sectionLabel": "Le processus",
+    "heading": "Opérationnel en quelques jours, pas des mois.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Réservez une démo gratuite",
+        "description": "Parlez-nous de votre entreprise lors d'un appel de 20 minutes. Nous identifierons exactement quels services auront le plus grand impact."
+      },
+      {
+        "number": "02",
+        "title": "Nous gérons la configuration",
+        "description": "Notre équipe configure tout — scripts IA, flux CRM, calendriers de contenu, profils SEO — adapté à votre entreprise."
+      },
+      {
+        "number": "03",
+        "title": "Votre entreprise croît",
+        "description": "Détendez-vous et regardez les prospects affluer. Des rapports mensuels vous tiennent informé. Nous continuons à optimiser. Vous continuez à croître."
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      { "value": "24", "suffix": "h/24", "label": "Toujours disponible" },
+      { "value": "4", "suffix": "", "label": "Lignes de service" },
+      { "value": "2", "suffix": "", "label": "Provinces desservies" }
+    ]
+  },
+  "testimonials": {
+    "sectionLabel": "Témoignages",
+    "heading": "Des entreprises qui ne ratent jamais une occasion.",
+    "items": [
+      {
+        "quote": "Depuis que nous utilisons la réceptionniste IA de Dabrily, nous n'avons manqué aucune réservation en dehors des heures d'ouverture. Notre accueil de patients a augmenté de 40% le premier mois.",
+        "name": "Dr. M. Tremblay",
+        "business": "Clinique dentaire",
+        "province": "QC"
+      },
+      {
+        "quote": "L'automatisation marketing me soulage énormément. Chaque nouvelle demande est suivie automatiquement, et nous avons constaté une vraie amélioration du taux de présence.",
+        "name": "Sarah K.",
+        "business": "Salon & Spa",
+        "province": "ON"
+      },
+      {
+        "quote": "Notre classement Google est passé de la 3e à la 1re page en 90 jours. La stratégie SEO bilingue a vraiment fait la différence sur le marché montréalais.",
+        "name": "J. Okafor",
+        "business": "Cabinet juridique",
+        "province": "QC"
+      }
+    ]
+  },
+  "signUpStrip": {
+    "heading": "Prêt à commencer?",
+    "subheading": "Inscription en moins de 2 minutes. Aucune carte de crédit requise.",
+    "cta": "Créer votre compte gratuit"
+  },
+  "ctaBanner": {
+    "heading": "Arrêtez de perdre des clients à cause des appels manqués.",
+    "subheading": "Réservez votre appel de découverte gratuit de 20 minutes aujourd'hui. Sans engagement, sans pression.",
+    "cta": "Réserver votre démo gratuite de 20 minutes"
+  },
+  "footer": {
+    "tagline": "Votre entreprise, toujours disponible.",
+    "servicesTitle": "Services",
+    "companyTitle": "Entreprise",
+    "legalTitle": "Légal",
+    "copyright": "© 2025 Dabrily. Ontario & Québec, Canada",
+    "services": ["Réceptionniste IA", "Automatisation marketing", "Réseaux sociaux & contenu", "Référencement & visibilité locale"],
+    "company": ["À propos", "Études de cas", "Blogue", "Contact"],
+    "legal": ["Politique de confidentialité", "Conditions d'utilisation", "Politique des témoins"],
+    "compliance": "LPRPSP · Loi 25 · LCAP · LPRPS"
+  },
+  "cookieBanner": {
+    "message": "Nous utilisons des témoins pour améliorer votre expérience. Les témoins nécessaires sont toujours actifs.",
+    "necessary": "Nécessaires",
+    "analytics": "Analytiques",
+    "marketing": "Marketing",
+    "accept": "Tout accepter",
+    "decline": "Nécessaires seulement",
+    "learnMore": "Politique des témoins"
+  },
+  "servicesPage": {
+    "hero": {
+      "label": "Nos offres",
+      "heading": "Des services IA conçus pour les entreprises de l'Ontario et du Québec.",
+      "subheading": "Quatre services entièrement gérés qui fonctionnent ensemble pour remplir votre agenda et développer votre réputation."
+    },
+    "services": [
+      {
+        "id": "ai-receptionist",
+        "title": "Réceptionniste IA",
+        "tagline": "Ne manquez plus jamais un appel. Jamais.",
+        "description": "La réceptionniste IA de Dabrily répond à chaque appel entrant — 24 heures sur 24, 7 jours sur 7 — avec une voix professionnelle à votre image. Elle réserve des rendez-vous, gère les questions fréquentes, achemine les appels urgents vers vous et envoie des suivis SMS automatisés. Entièrement bilingue en anglais et en français, et conforme à la LPRPS pour les clients du secteur de la santé en Ontario.",
+        "features": [
+          "Réponse instantanée avec une voix professionnelle à votre image",
+          "Réservation de rendez-vous en temps réel avec synchronisation d'agenda",
+          "Scripts FAQ personnalisés pour votre entreprise",
+          "Escalade des appels urgents vers le propriétaire ou le personnel de garde",
+          "Suivi SMS automatisé après chaque appel",
+          "Bilingue: anglais et français",
+          "Conforme à la LPRPS pour les clients du domaine médical et dentaire"
+        ],
+        "idealClient": "Cliniques dentaires et médicales, cabinets juridiques, restaurants, salons de coiffure, CVAC et métiers — toute entreprise qui perd des revenus lorsque les appels restent sans réponse.",
+        "color": "primary"
+      },
+      {
+        "id": "marketing-automation",
+        "title": "Automatisation marketing",
+        "tagline": "Faites le suivi de chaque prospect. Automatiquement.",
+        "description": "Chaque demande reçue par votre entreprise déclenche une séquence de suivi personnalisée. Dabrily déploie des flux de travail automatisés — courriels de bienvenue, séquences de nurturing, relances SMS pour les absents et campagnes de réactivation pour les contacts dormants. La gestion des consentements conforme au LCAP est intégrée dès le premier jour.",
+        "features": [
+          "Formulaires de capture de prospects synchronisés automatiquement avec votre CRM",
+          "Séquences de courriels de bienvenue et de nurturing",
+          "Relance SMS pour les absents et les prospects froids",
+          "Campagnes de réactivation pour les contacts dormants",
+          "Gestion du double consentement conforme au LCAP",
+          "Rapport de performance mensuel"
+        ],
+        "idealClient": "Toute entreprise recevant des demandes en ligne — salons, cliniques, cabinets juridiques, studios de fitness, commerces de détail qui perdent des prospects par manque de suivi rapide.",
+        "color": "accent"
+      },
+      {
+        "id": "social-media",
+        "title": "Réseaux sociaux & gestion de contenu",
+        "tagline": "Une équipe de contenu complète, à une fraction du coût.",
+        "description": "Dabrily gère l'ensemble de votre présence sur les réseaux sociaux — stratégie, création de contenu, planification et gestion de communauté. Nous produisons des graphiques originaux, des textes assistés par IA avec révision humaine, et publions sur toutes les principales plateformes selon un calendrier éditorial mensuel.",
+        "features": [
+          "Calendrier de contenu mensuel avec stratégie adaptée à chaque plateforme",
+          "Graphiques et visuels originaux à votre image",
+          "Textes assistés par IA avec révision qualité humaine",
+          "Publication sur Facebook, Instagram, TikTok, LinkedIn et X",
+          "Gestion de communauté et traitement des commentaires",
+          "Rapport analytique mensuel"
+        ],
+        "idealClient": "Restaurants, commerces de détail, salons & spas, studios de fitness, et toute entreprise locale ayant besoin d'une présence sociale cohérente et professionnelle.",
+        "color": "secondary"
+      },
+      {
+        "id": "seo",
+        "title": "Référencement & visibilité locale",
+        "tagline": "Soyez trouvé en premier. En anglais et en français.",
+        "description": "Dabrily gère l'empreinte numérique locale complète de votre entreprise — Fiche Google, création de citations dans plus de 50 répertoires, référencement sur page, campagnes de génération d'avis et stratégie de mots-clés bilingue pour le Québec. Nous veillons à ce que votre entreprise apparaisse en premier lorsque les clients de l'Ontario et du Québec cherchent vos services.",
+        "features": [
+          "Configuration et optimisation de la Fiche d'établissement Google",
+          "Création de citations dans plus de 50 répertoires locaux",
+          "Référencement sur page pour votre site web",
+          "Campagne de génération d'avis (Google et plateformes sectorielles)",
+          "Stratégie de mots-clés bilingue (EN + FR pour le Québec)",
+          "Rapport mensuel de classement et aperçu du trafic"
+        ],
+        "idealClient": "Toute entreprise locale en Ontario ou au Québec souhaitant être trouvée en ligne — cliniques, restaurants, métiers, cabinets juridiques, studios de bien-être et commerces de détail.",
+        "color": "purple"
+      }
+    ],
+    "faq": {
+      "heading": "Questions fréquentes",
+      "items": [
+        {
+          "question": "Dans quel délai Dabrily peut-il démarrer?",
+          "answer": "La plupart des clients sont opérationnels dans les 5 à 7 jours ouvrables suivant l'inscription. Votre réceptionniste IA est généralement active dans les 48 heures suivant l'appel d'intégration."
+        },
+        {
+          "question": "Y a-t-il un contrat ou une durée minimale?",
+          "answer": "Nous proposons des contrats mensuels sans engagement à long terme. Nous méritons votre confiance chaque mois."
+        },
+        {
+          "question": "La réceptionniste IA est-elle vraiment bilingue?",
+          "answer": "Oui. La réceptionniste IA gère les appels en anglais et en français, en s'adaptant facilement à la préférence linguistique de l'appelant."
+        },
+        {
+          "question": "Comment Dabrily gère-t-il la conformité au LCAP?",
+          "answer": "Chaque campagne courriel et SMS utilise le double consentement avec des enregistrements horodatés. Des liens de désabonnement conformes au LCAP figurent dans chaque message commercial."
+        },
+        {
+          "question": "Quels secteurs Dabrily dessert-il?",
+          "answer": "Nous servons un large éventail de PME en Ontario et au Québec — cliniques dentaires et médicales, cabinets juridiques, restaurants, salons & spas, CVAC et métiers, commerce de détail, physiothérapie, et bien d'autres."
+        },
+        {
+          "question": "Puis-je choisir un seul service ou dois-je prendre la suite complète?",
+          "answer": "Vous pouvez commencer avec n'importe quel service individuel et en ajouter d'autres au fur et à mesure de la croissance de votre entreprise. La formule complète offre une réduction lorsque vous combinez les quatre services."
+        }
+      ]
+    }
+  },
+  "aboutPage": {
+    "hero": {
+      "label": "Notre histoire",
+      "heading": "Conçu pour les entreprises qui méritent des outils de niveau entreprise.",
+      "subheading": "Dabrily a été fondé sur une conviction simple: que chaque propriétaire de petite entreprise mérite les mêmes outils d'automatisation puissants que les plus grandes entreprises — sans le prix de l'entreprise."
+    },
+    "founder": {
+      "name": "Ernest Fonjie",
+      "title": "Fondateur et PDG, Dabrily",
+      "story": "J'ai créé Dabrily parce que j'ai vu trop d'excellentes entreprises perdre des clients à cause d'appels manqués et de suivis tardifs — non pas parce qu'elles ne s'en souciaient pas, mais simplement parce qu'elles ne pouvaient pas être partout à la fois. Un dentiste à Mississauga perdant un nouveau patient parce que personne n'a répondu à 19h. Un restaurateur à Montréal manquant une réservation parce qu'il était en cuisine. J'ai construit Dabrily pour être le partenaire silencieux dont chaque propriétaire de PME a besoin — celui qui ne dort jamais, ne manque jamais un appel et fait toujours le suivi. Nous desservons l'Ontario et le Québec parce que ce sont des communautés que je connais et pour lesquelles je me soucie. Notre approche bilingue et axée sur la conformité n'est pas un ajout tardif — c'est le fondement."
+    },
+    "values": [
+      {
+        "title": "Accessibilité",
+        "description": "Les outils IA de niveau entreprise devraient être accessibles à chaque petite entreprise, pas seulement aux entreprises Fortune 500 avec des budgets tech à sept chiffres."
+      },
+      {
+        "title": "Confiance",
+        "description": "Nous gérons les données de vos clients avec le même soin que vous. LPRPSP, Loi 25, LCAP, LPRPS — la conformité n'est pas négociable."
+      },
+      {
+        "title": "Résultats",
+        "description": "Nous mesurons le succès par votre croissance. Rapports mensuels, indicateurs transparents et optimisation continue — aucun masquage derrière des statistiques de vanité."
+      }
+    ],
+    "regions": {
+      "heading": "Fiers de servir l'Ontario et le Québec",
+      "ontario": {
+        "title": "Ontario",
+        "description": "De Toronto et la RGT à Ottawa, Brampton, Mississauga et au-delà — nous servons la communauté PME diversifiée de l'Ontario avec des services conformes à la LPRPSP et à la LPRPS."
+      },
+      "quebec": {
+        "title": "Québec",
+        "description": "Montréal, Québec et les marchés régionaux — IA bilingue, conformité à la Loi 25 et services français conformes à la Loi 96 pour l'environnement réglementaire unique du Québec."
+      }
+    },
+    "compliance": {
+      "heading": "Une conformité sur laquelle vous pouvez compter",
+      "subheading": "Nous gérons la complexité réglementaire pour que vous n'ayez pas à le faire."
+    }
+  },
+  "caseStudiesPage": {
+    "hero": {
+      "label": "Résultats clients",
+      "heading": "Des résultats concrets. De vraies entreprises.",
+      "subheading": "Scénarios illustratifs basés sur les défis que nous résolvons dans les secteurs de l'Ontario et du Québec."
+    },
+    "filters": ["Tous", "Dentaire & médical", "Restaurant", "Salon & Spa", "Juridique", "CVAC & métiers"],
+    "studies": [
+      {
+        "industry": "Dentaire & médical",
+        "province": "ON",
+        "problem": "Une clinique dentaire familiale à Mississauga perdait 8 à 12 demandes de réservation après les heures d'ouverture chaque semaine parce que les appels allaient à la messagerie vocale. Le personnel n'arrivait pas à gérer les rappels le lendemain matin.",
+        "solution": "Déploiement de la réceptionniste IA + automatisation marketing. Appels répondus 24h/24, rendez-vous pris directement dans l'agenda de la clinique. Taux d'absence traité avec des rappels automatisés.",
+        "outcome": "Augmentation de 42% des nouvelles prises de rendez-vous en 60 jours",
+        "services": ["Réceptionniste IA", "Automatisation marketing"]
+      },
+      {
+        "industry": "Restaurant",
+        "province": "QC",
+        "problem": "Un bistro populaire à Montréal n'avait aucune présence cohérente sur les réseaux sociaux et était invisible sur Google Maps. Les appels de réservation du week-end étaient fréquemment manqués pendant les heures de pointe en cuisine.",
+        "solution": "Déploiement de réceptionniste IA + réseaux sociaux + SEO. Stratégie de contenu en français, optimisation de la Fiche Google, et réponse aux appels 24h/24 pour les réservations.",
+        "outcome": "Classement Google passé de la 4e à la 1re page en 90 jours",
+        "services": ["Réceptionniste IA", "Réseaux sociaux & contenu", "Référencement & visibilité locale"]
+      },
+      {
+        "industry": "Salon & Spa",
+        "province": "ON",
+        "problem": "Un salon de coiffure à Ottawa avait un taux d'absence de 35% pour les rendez-vous, perdait du trafic de passage au profit de concurrents avec un meilleur référencement local, et comptait entièrement sur le bouche-à-oreille pour les nouveaux clients.",
+        "solution": "Déploiement de réceptionniste IA + automatisation marketing + SEO. Rappels de rendez-vous automatisés, création de citations locales et campagnes de réactivation pour les clients inactifs.",
+        "outcome": "Taux d'absence réduit de 35% à 11% en 45 jours",
+        "services": ["Réceptionniste IA", "Automatisation marketing", "Référencement & visibilité locale"]
+      },
+      {
+        "industry": "Juridique",
+        "province": "ON",
+        "problem": "Un cabinet d'avocats spécialisé en immigration à Toronto perdait des clients potentiels qui appelaient après 17h ou le week-end — environ 30% de toutes les demandes entrantes — et n'avait pas de système de suivi pour les soumissions de formulaires web.",
+        "solution": "Déploiement de la suite complète. Réceptionniste IA pour l'accueil après les heures, automatisation marketing pour le nurturing des prospects, et stratégie SEO ciblant les mots-clés d'immigration à Toronto.",
+        "outcome": "30% de consultations qualifiées supplémentaires réservées par mois",
+        "services": ["Réceptionniste IA", "Automatisation marketing", "Référencement & visibilité locale", "Réseaux sociaux & contenu"]
+      }
+    ],
+    "disclaimer": "Ces scénarios sont représentatifs des types de résultats que Dabrily offre. Les résultats spécifiques varient selon l'entreprise, le marché et le mix de services.",
+    "cta": {
+      "heading": "Prêt à écrire votre propre histoire de succès?",
+      "button": "Réserver une démo gratuite"
+    }
+  },
+  "blogPage": {
+    "hero": {
+      "label": "Perspectives",
+      "heading": "Conseils en automatisation IA pour les entreprises de l'Ontario et du Québec.",
+      "subheading": "Guides pratiques, nouvelles du secteur et stratégies de croissance — en anglais et en français."
+    },
+    "categories": ["Tous", "Réceptionniste IA", "Automatisation marketing", "Référencement", "Entreprises ontariennes", "Entreprises québécoises"],
+    "readMore": "Lire l'article",
+    "subscribe": {
+      "heading": "Recevez des conseils de croissance gratuits dans votre boîte courriel.",
+      "subheading": "Rejoignez des propriétaires d'entreprises de l'Ontario et du Québec.",
+      "placeholder": "Votre adresse courriel"
+    }
+  },
+  "bookDemoPage": {
+    "hero": {
+      "label": "Réserver une démo",
+      "heading": "Voyez Dabrily en action.",
+      "subheading": "Choisissez une heure pour votre appel de découverte gratuit de 20 minutes. Nous examinerons vos besoins commerciaux et vous montrerons exactement comment Dabrily peut vous aider."
+    },
+    "qualifier": {
+      "heading": "Parlez-nous un peu de votre entreprise",
+      "subheading": "Prend 60 secondes. Nous aide à préparer une démo pertinente pour vous."
+    },
+    "expect": {
+      "heading": "À quoi s'attendre",
+      "steps": [
+        {
+          "title": "Appel de 20 minutes",
+          "description": "Une conversation ciblée sur votre entreprise — votre secteur, vos principaux points de douleur et vos objectifs."
+        },
+        {
+          "title": "Démo en direct",
+          "description": "Nous vous montrerons exactement comment la réceptionniste IA, l'automatisation et les autres services fonctionnent pour une entreprise comme la vôtre."
+        },
+        {
+          "title": "Recommandation personnalisée",
+          "description": "Vous repartirez avec une idée claire des services qui auraient le plus grand impact — et une proposition sans pression."
+        }
+      ]
+    },
+    "faq": {
+      "heading": "FAQ sur la démo",
+      "items": [
+        {
+          "question": "La démo est-elle payante?",
+          "answer": "Non. L'appel de découverte est entièrement gratuit et sans obligation d'achat."
+        },
+        {
+          "question": "Avec qui vais-je parler?",
+          "answer": "Vous parlerez directement avec Ernest, le fondateur de Dabrily, ou un membre senior de l'équipe qui comprend votre secteur."
+        },
+        {
+          "question": "L'appel peut-il se faire en français?",
+          "answer": "Absolument. Nous offrons des appels de découverte en anglais et en français."
+        },
+        {
+          "question": "Que dois-je préparer?",
+          "answer": "Rien de spécifique n'est requis. Si vous avez des questions sur vos outils ou votre configuration actuels, gardez-les à portée de main. Nous nous occupons du reste."
+        }
+      ]
+    }
+  },
+  "signUpPage": {
+    "hero": {
+      "label": "Commencer",
+      "heading": "Créez votre compte Dabrily.",
+      "subheading": "Remplissez le formulaire ci-dessous et nous vous contacterons dans un délai d'un jour ouvrable pour vous configurer."
+    },
+    "caslFr": "Je consens à recevoir des messages électroniques commerciaux de Dabrily concernant ses services d'automatisation IA pour les petites entreprises. Je peux me désabonner à tout moment.",
+    "success": {
+      "heading": "Vous êtes inscrit!",
+      "message": "Merci de vous être inscrit. Nous vous contacterons dans un délai d'un jour ouvrable pour configurer votre compte."
+    }
+  },
+  "contactPage": {
+    "hero": {
+      "label": "Nous contacter",
+      "heading": "Nous serions ravis de vous entendre.",
+      "subheading": "Questions, demandes de partenariat, ou simplement pour dire bonjour — notre équipe répond dans un délai d'un jour ouvrable."
+    },
+    "info": {
+      "email": "hello@dabrily.com",
+      "location": "Ontario, Canada",
+      "response": "Réponse dans un délai d'un jour ouvrable"
+    }
+  },
+  "privacyPage": {
+    "title": "Politique de confidentialité",
+    "lastUpdated": "Dernière mise à jour: 1er janvier 2025"
+  },
+  "termsPage": {
+    "title": "Conditions d'utilisation",
+    "lastUpdated": "Dernière mise à jour: 1er janvier 2025"
+  },
+  "cookiesPage": {
+    "title": "Politique des témoins",
+    "lastUpdated": "Dernière mise à jour: 1er janvier 2025"
+  },
+  "compliance": {
+    "pipeda": "LPRPSP",
+    "law25": "Loi 25",
+    "casl": "LCAP",
+    "phipa": "LPRPS",
+    "bill96": "Loi 96"
+  }
+}
