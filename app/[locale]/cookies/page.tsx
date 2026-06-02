@@ -61,7 +61,7 @@ function CookiesContentEn() {
       <p>You can manage your cookie preferences at any time by clicking the cookie banner that appears on your first visit, or by clearing your browser storage. You may also control cookies through your browser settings.</p>
 
       <h2>Contact</h2>
-      <p>For questions about our use of cookies: <a href="mailto:hello@dabrily.com">hello@dabrily.com</a></p>
+      <p>For questions about our use of cookies: <a href="mailto:info@dabrily.com">info@dabrily.com</a></p>
     </>
   )
 }
@@ -87,7 +87,7 @@ function CookiesContentFr() {
       <p>Vous pouvez gérer vos préférences en matière de témoins à tout moment via la bannière de consentement ou en effaçant le stockage de votre navigateur.</p>
 
       <h2>Contact</h2>
-      <p><a href="mailto:hello@dabrily.com">hello@dabrily.com</a></p>
+      <p><a href="mailto:info@dabrily.com">info@dabrily.com</a></p>
     </>
   )
 }

@@ -62,7 +62,7 @@ function TermsContentEn() {
       <p>We reserve the right to modify these Terms of Service at any time. Changes take effect immediately upon posting. Your continued use of the Website constitutes acceptance of the revised terms.</p>
 
       <h2>9. Contact</h2>
-      <p>For questions about these terms: <a href="mailto:hello@dabrily.com">hello@dabrily.com</a></p>
+      <p>For questions about these terms: <a href="mailto:info@dabrily.com">info@dabrily.com</a></p>
     </>
   )
 }
@@ -89,7 +89,7 @@ function TermsContentFr() {
       <p>Les présentes conditions sont régies par les lois de la Province d&rsquo;Ontario et les lois fédérales du Canada.</p>
 
       <h2>7. Contact</h2>
-      <p><a href="mailto:hello@dabrily.com">hello@dabrily.com</a></p>
+      <p><a href="mailto:info@dabrily.com">info@dabrily.com</a></p>
     </>
   )
 }

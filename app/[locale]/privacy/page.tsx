@@ -37,7 +37,7 @@ function PrivacyContentEn() {
 
       <h2>2. Privacy Officer</h2>
       <p>Dabrily has designated a Privacy Officer responsible for compliance with applicable privacy laws:</p>
-      <p><strong>Ernest Fonjie</strong><br />Privacy Officer, Dabrily<br />Email: <a href="mailto:hello@dabrily.com">hello@dabrily.com</a><br />Location: Ontario, Canada</p>
+      <p><strong>Ernest Fonjie</strong><br />Privacy Officer, Dabrily<br />Email: <a href="mailto:info@dabrily.com">info@dabrily.com</a><br />Location: Ontario, Canada</p>
 
       <h2>3. Information We Collect</h2>
       <p>We collect personal information that you voluntarily provide when you:</p>
@@ -65,7 +65,7 @@ function PrivacyContentEn() {
       <p>We will not use your personal information for any purpose other than those described above without your consent.</p>
 
       <h2>6. CASL Consent</h2>
-      <p>Before sending commercial electronic messages (email or SMS), we obtain your express or implied consent as required by CASL. Every commercial message includes an unsubscribe mechanism. Consent is timestamped and stored in our CRM. You may withdraw consent at any time by clicking &ldquo;Unsubscribe&rdquo; in any email or by contacting us at hello@dabrily.com.</p>
+      <p>Before sending commercial electronic messages (email or SMS), we obtain your express or implied consent as required by CASL. Every commercial message includes an unsubscribe mechanism. Consent is timestamped and stored in our CRM. You may withdraw consent at any time by clicking &ldquo;Unsubscribe&rdquo; in any email or by contacting us at info@dabrily.com.</p>
 
       <h2>7. Disclosure of Personal Information</h2>
       <p>We do not sell your personal information. We may disclose your information to:</p>
@@ -88,7 +88,7 @@ function PrivacyContentEn() {
         <li>File a complaint with the Office of the Privacy Commissioner of Canada</li>
       </ul>
       <p>Québec residents have additional rights under Law 25, including the right to data portability and the right to be informed of automated decision-making.</p>
-      <p>To exercise any of these rights, contact: <a href="mailto:hello@dabrily.com">hello@dabrily.com</a></p>
+      <p>To exercise any of these rights, contact: <a href="mailto:info@dabrily.com">info@dabrily.com</a></p>
 
       <h2>10. Security</h2>
       <p>We implement technical and organisational measures to protect your personal information against unauthorised access, disclosure, alteration, or destruction. These include encrypted data transmission (HTTPS), access controls, and regular security assessments.</p>
@@ -103,7 +103,7 @@ function PrivacyContentEn() {
       <p>We may update this Privacy Policy from time to time. We will post the updated policy on this page with a revised date. Continued use of our website after changes constitutes your acceptance of the updated policy.</p>
 
       <h2>14. Contact Us</h2>
-      <p>For any privacy-related questions or requests, please contact our Privacy Officer:<br /><a href="mailto:hello@dabrily.com">hello@dabrily.com</a></p>
+      <p>For any privacy-related questions or requests, please contact our Privacy Officer:<br /><a href="mailto:info@dabrily.com">info@dabrily.com</a></p>
     </>
   )
 }
@@ -116,7 +116,7 @@ function PrivacyContentFr() {
 
       <h2>2. Responsable de la protection des renseignements personnels</h2>
       <p>Dabrily a désigné un responsable de la protection des renseignements personnels :</p>
-      <p><strong>Ernest Fonjie</strong><br />Responsable, Protection des renseignements personnels<br />Courriel : <a href="mailto:hello@dabrily.com">hello@dabrily.com</a><br />Lieu : Ontario, Canada</p>
+      <p><strong>Ernest Fonjie</strong><br />Responsable, Protection des renseignements personnels<br />Courriel : <a href="mailto:info@dabrily.com">info@dabrily.com</a><br />Lieu : Ontario, Canada</p>
 
       <h2>3. Renseignements que nous recueillons</h2>
       <p>Nous recueillons uniquement les renseignements nécessaires à la finalité déclarée (minimisation des données). Cela peut inclure : nom, nom de l&rsquo;entreprise, adresse courriel, numéro de téléphone, province, secteur d&rsquo;activité et services d&rsquo;intérêt.</p>
@@ -128,7 +128,7 @@ function PrivacyContentFr() {
       <p>En cas d&rsquo;incident de confidentialité, nous informerons la CAI dans un délai de 72 heures conformément à la Loi 25, ainsi que les personnes concernées si le risque de préjudice grave est réel.</p>
 
       <h2>6. Nous contacter</h2>
-      <p><a href="mailto:hello@dabrily.com">hello@dabrily.com</a></p>
+      <p><a href="mailto:info@dabrily.com">info@dabrily.com</a></p>
     </>
   )
 }

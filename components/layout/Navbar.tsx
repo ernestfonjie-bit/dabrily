@@ -61,12 +61,6 @@ export default function Navbar() {
             <div className="hidden lg:flex items-center gap-3">
               <LanguageToggle />
               <Link
-                href={`/${locale}/sign-up`}
-                className="px-4 py-2 text-sm font-semibold text-primary border-2 border-primary/30 rounded-btn hover:border-primary hover:bg-bgSoft transition-all duration-200"
-              >
-                {t('signUp')}
-              </Link>
-              <Link
                 href={`/${locale}/book-demo`}
                 className="px-5 py-2.5 text-sm font-semibold text-white bg-primary rounded-btn hover:bg-blue-600 shadow-btn hover:shadow-card-hover transition-all duration-200"
               >
@@ -129,13 +123,6 @@ export default function Navbar() {
 
             <div className="px-6 pb-10 flex flex-col gap-3">
               <LanguageToggle className="self-start" />
-              <Link
-                href={`/${locale}/sign-up`}
-                onClick={() => setOpen(false)}
-                className="w-full py-3 text-center font-semibold text-primary border-2 border-primary rounded-btn hover:bg-bgSoft transition-all"
-              >
-                {t('signUp')}
-              </Link>
               <Link
                 href={`/${locale}/book-demo`}
                 onClick={() => setOpen(false)}

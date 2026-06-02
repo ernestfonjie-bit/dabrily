@@ -1,11 +1,11 @@
 import Link from 'next/link'
-import { useLocale, useTranslations } from 'next-intl'
+import { useLocale } from 'next-intl'
 import AnimateIn from '@/components/shared/AnimateIn'
-import { ArrowRight, Zap } from 'lucide-react'
+import { ArrowRight, Calendar } from 'lucide-react'
 
 export default function SignUpStrip() {
   const locale = useLocale()
-  const t = useTranslations('signUpStrip')
+  const isFr = locale === 'fr'
 
   return (
     <section className="py-16 bg-primary/5 border-y border-primary/10">
@@ -13,18 +13,24 @@ export default function SignUpStrip() {
         <AnimateIn className="flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="flex items-center gap-4">
             <div className="w-12 h-12 rounded-card bg-primary/10 flex items-center justify-center flex-shrink-0">
-              <Zap size={22} className="text-primary" />
+              <Calendar size={22} className="text-primary" />
             </div>
             <div>
-              <h3 className="font-heading font-bold text-xl text-textPrimary">{t('heading')}</h3>
-              <p className="text-textSecondary text-sm mt-0.5">{t('subheading')}</p>
+              <h3 className="font-heading font-bold text-xl text-textPrimary">
+                {isFr ? 'Prêt à voir Dabrily en action?' : 'Ready to see Dabrily in action?'}
+              </h3>
+              <p className="text-textSecondary text-sm mt-0.5">
+                {isFr
+                  ? 'Démo gratuite de 20 min · Aucun engagement · Disponible EN & FR'
+                  : 'Free 20-min demo · No commitment · Available in EN & FR'}
+              </p>
             </div>
           </div>
           <Link
-            href={`/${locale}/sign-up`}
+            href={`/${locale}/book-demo`}
             className="flex-shrink-0 inline-flex items-center gap-2 px-7 py-4 bg-primary text-white font-semibold rounded-btn shadow-btn hover:bg-blue-600 hover:shadow-card-hover transition-all duration-300 group"
           >
-            {t('cta')}
+            {isFr ? 'Réserver ma démo gratuite' : 'Book My Free Demo'}
             <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
           </Link>
         </AnimateIn>

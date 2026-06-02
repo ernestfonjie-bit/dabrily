@@ -14,9 +14,9 @@ export default function ContactPage() {
   const t = useTranslations('contactPage')
 
   const contactInfo = [
-    { icon: Mail,  value: t('info.email'),    label: 'Email' },
-    { icon: MapPin, value: t('info.location'), label: 'Location' },
-    { icon: Clock, value: t('info.response'),  label: 'Response time' },
+    { icon: Mail,  value: 'info@dabrily.com',  label: 'Email', href: 'mailto:info@dabrily.com' },
+    { icon: MapPin, value: t('info.location'), label: 'Location', href: null },
+    { icon: Clock, value: t('info.response'),  label: 'Response time', href: null },
   ]
 
   return (
@@ -53,14 +53,18 @@ export default function ContactPage() {
           {/* Right: Contact info */}
           <AnimateIn delay={0.15}>
             <div className="space-y-4">
-              {contactInfo.map(({ icon: Icon, value, label }) => (
+              {contactInfo.map(({ icon: Icon, value, label, href }) => (
                 <div key={label} className="bg-white rounded-card border border-border p-5 shadow-card flex gap-4 items-center">
                   <div className="w-11 h-11 rounded-card bg-primary/10 flex items-center justify-center flex-shrink-0">
                     <Icon size={20} className="text-primary" />
                   </div>
                   <div>
                     <p className="text-xs text-textTertiary font-medium mb-0.5">{label}</p>
-                    <p className="font-semibold text-textPrimary">{value}</p>
+                    {href ? (
+                      <a href={href} className="font-semibold text-primary hover:underline">{value}</a>
+                    ) : (
+                      <p className="font-semibold text-textPrimary">{value}</p>
+                    )}
                   </div>
                 </div>
               ))}
