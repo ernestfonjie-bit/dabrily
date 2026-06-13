@@ -150,14 +150,14 @@ export default function Hero() {
               >
                 <X size={20} />
               </button>
-              <div className="aspect-video bg-textPrimary flex items-center justify-center">
-                <div className="text-center text-white">
-                  <div className="w-20 h-20 rounded-full border-4 border-white/30 flex items-center justify-center mx-auto mb-4">
-                    <Play size={36} className="ml-2" />
-                  </div>
-                  <p className="font-semibold text-lg opacity-80">Explainer video coming soon</p>
-                  <p className="text-sm opacity-60 mt-1">Replace this with your YouTube embed URL in Hero.tsx</p>
-                </div>
+              <div className="aspect-video">
+                <iframe
+                  src={`https://www.youtube.com/embed/${locale === 'fr' ? 'V_rLIcHWLl8' : '8bpYk9AFHwQ'}?autoplay=1&rel=0`}
+                  title={locale === 'fr' ? 'Dabrily — Solutions IA pour les PME de l\'Ontario et du Québec' : 'Dabrily — AI Solutions for Ontario & Québec Small Businesses'}
+                  className="w-full h-full"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                />
               </div>
             </motion.div>
           </motion.div>
