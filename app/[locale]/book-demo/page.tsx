@@ -24,9 +24,9 @@ const TRUST = [
   { icon: Calendar, en: 'Available in English & French', fr: 'Disponible en FR et EN'   },
 ]
 
-/* ── Zoho calendar placeholder / embed ────────── */
-function ZohoCalendar({ locale }: { locale: string }) {
-  const src = process.env.NEXT_PUBLIC_ZOHO_BOOKINGS_URL
+/* ── Booking calendar (Calendly) placeholder / embed ── */
+function BookingCalendar({ locale }: { locale: string }) {
+  const src = process.env.NEXT_PUBLIC_BOOKING_URL
   const isFr = locale === 'fr'
 
   if (!src) {
@@ -40,25 +40,26 @@ function ZohoCalendar({ locale }: { locale: string }) {
         </h3>
         <p className="text-textSecondary text-sm max-w-sm leading-relaxed mb-4">
           {isFr
-            ? 'Votre calendrier Zoho Bookings apparaîtra ici. Ajoutez la variable NEXT_PUBLIC_ZOHO_BOOKINGS_URL dans Vercel.'
-            : 'Your Zoho Bookings calendar will appear here. Add the NEXT_PUBLIC_ZOHO_BOOKINGS_URL variable in Vercel to activate it.'}
+            ? 'Votre calendrier Calendly apparaîtra ici. Ajoutez la variable NEXT_PUBLIC_BOOKING_URL dans Vercel.'
+            : 'Your Calendly booking calendar will appear here. Add the NEXT_PUBLIC_BOOKING_URL variable in Vercel to activate it.'}
         </p>
         <span className="text-xs text-primary font-mono bg-primary/10 px-3 py-1.5 rounded-pill">
-          NEXT_PUBLIC_ZOHO_BOOKINGS_URL
+          NEXT_PUBLIC_BOOKING_URL
         </span>
       </div>
     )
   }
 
+  const embedUrl = `${src}?embed_type=Inline&hide_gdpr_banner=1&background_color=ffffff&text_color=0f172a&primary_color=0a6cff`
+
   return (
     <iframe
-      src={src}
+      src={embedUrl}
       title={isFr ? 'Réserver un appel Dabrily' : 'Book a Dabrily call'}
       width="100%"
-      height="640"
+      height="700"
       className="rounded-card border border-border"
-      allow="camera; microphone"
-      sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
+      frameBorder="0"
     />
   )
 }
@@ -208,8 +209,8 @@ export default function BookDemoPage() {
                   </div>
                 </div>
 
-                {/* Zoho calendar */}
-                <ZohoCalendar locale={locale} />
+                {/* Booking calendar */}
+                <BookingCalendar locale={locale} />
 
                 {/* Fallback direct contact */}
                 <p className="text-center text-textTertiary text-sm mt-6">
