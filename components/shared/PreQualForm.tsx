@@ -7,6 +7,7 @@ import {
   Building2, MapPin, Briefcase, AlertCircle,
 } from 'lucide-react'
 import { cn } from '@/lib/utils'
+import { trackPixelEvent } from '@/lib/pixel'
 
 /* ─── Types ─────────────────────────────────────────── */
 interface FormState {
@@ -158,6 +159,7 @@ export default function PreQualForm({ onSuccess }: PreQualFormProps) {
       })
       const data = await res.json()
       if (data.success) {
+        trackPixelEvent('Lead', { content_name: 'book_demo_prequal' })
         onSuccess()
       } else {
         throw new Error(data.message ?? 'Submission failed')

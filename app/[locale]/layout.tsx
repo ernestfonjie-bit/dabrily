@@ -8,6 +8,7 @@ import Footer from '@/components/layout/Footer'
 import CookieBanner from '@/components/layout/CookieBanner'
 import ZohoSalesIQ from '@/components/zoho/ZohoSalesIQ'
 import BackgroundFx from '@/components/shared/BackgroundFx'
+import MetaPixel from '@/components/shared/MetaPixel'
 import '@/app/globals.css'
 
 const jakarta = Plus_Jakarta_Sans({
@@ -75,6 +76,7 @@ export default async function LocaleLayout({
           <Footer />
           <CookieBanner />
           <ZohoSalesIQ widgetCode={process.env.NEXT_PUBLIC_SALES_IQ_CODE} />
+          <MetaPixel pixelId={process.env.NEXT_PUBLIC_META_PIXEL_ID} />
         </NextIntlClientProvider>
       </body>
     </html>

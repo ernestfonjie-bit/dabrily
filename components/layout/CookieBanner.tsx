@@ -6,6 +6,7 @@ import { useLocale, useTranslations } from 'next-intl'
 import { Cookie, X } from 'lucide-react'
 
 const STORAGE_KEY = 'dabrily-cookie-consent'
+const CONSENT_EVENT = 'dabrily-consent-updated'
 
 export default function CookieBanner() {
   const [visible, setVisible] = useState(false)
@@ -19,11 +20,13 @@ export default function CookieBanner() {
 
   const accept = () => {
     localStorage.setItem(STORAGE_KEY, JSON.stringify({ necessary: true, analytics: true, marketing: true }))
+    window.dispatchEvent(new Event(CONSENT_EVENT))
     setVisible(false)
   }
 
   const decline = () => {
     localStorage.setItem(STORAGE_KEY, JSON.stringify({ necessary: true, analytics: false, marketing: false }))
+    window.dispatchEvent(new Event(CONSENT_EVENT))
     setVisible(false)
   }
 
