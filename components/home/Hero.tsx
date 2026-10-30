@@ -1,20 +1,46 @@
 'use client'
 
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import Link from 'next/link'
 import { useLocale, useTranslations } from 'next-intl'
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion'
+import gsap from 'gsap'
+import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import { useGSAP } from '@gsap/react'
 import { ArrowRight, Play, X, Phone, Check, Calendar, MessageSquare, Star } from 'lucide-react'
+
+gsap.registerPlugin(ScrollTrigger, useGSAP)
 
 export default function Hero() {
   const [videoOpen, setVideoOpen] = useState(false)
   const locale = useLocale()
   const t = useTranslations('hero')
   const prefersReduced = useReducedMotion()
+  const sectionRef = useRef<HTMLElement>(null)
+
+  // Scroll-out parallax: layers drift at different speeds as the hero leaves the viewport.
+  // GSAP targets plain wrapper divs so it never fights Framer Motion's entrance transforms.
+  useGSAP(
+    () => {
+      const mm = gsap.matchMedia()
+      mm.add('(prefers-reduced-motion: no-preference)', () => {
+        gsap
+          .timeline({
+            defaults: { ease: 'none' },
+            scrollTrigger: { trigger: sectionRef.current, start: 'top top', end: 'bottom top', scrub: 0.6 },
+          })
+          .to('[data-hero="text"]', { y: -120, autoAlpha: 0.2 }, 0)
+          .to('[data-hero="phone"]', { y: -220, rotate: -4, scale: 0.94 }, 0)
+          .to('[data-hero="blobs"]', { y: 160 }, 0)
+      })
+      return () => mm.revert()
+    },
+    { scope: sectionRef }
+  )
 
   return (
     <>
-      <section className="relative min-h-[92vh] flex items-center overflow-hidden bg-white">
+      <section ref={sectionRef} className="relative min-h-[92vh] flex items-center overflow-hidden bg-white">
         {/* Animated gradient mesh background */}
         <div
           className="absolute inset-0 opacity-[0.07]"
@@ -25,17 +51,17 @@ export default function Hero() {
         />
         {/* Animated blobs */}
         {!prefersReduced && (
-          <>
+          <div data-hero="blobs" className="absolute inset-0 pointer-events-none">
             <div className="absolute top-20 left-[10%] w-64 h-64 rounded-full bg-primary/10 blur-3xl animate-[float_8s_ease-in-out_infinite]" />
             <div className="absolute bottom-20 right-[15%] w-80 h-80 rounded-full bg-purple/10 blur-3xl animate-[float_10s_ease-in-out_infinite_2s]" />
             <div className="absolute top-1/2 right-[30%] w-48 h-48 rounded-full bg-secondary/10 blur-3xl animate-[float_12s_ease-in-out_infinite_1s]" />
-          </>
+          </div>
         )}
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 relative z-10 w-full">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             {/* Left: Text */}
-            <div>
+            <div data-hero="text">
               <motion.div
                 initial={prefersReduced ? {} : { opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -119,7 +145,9 @@ export default function Hero() {
               transition={{ duration: 0.8, delay: 0.2, ease: 'easeOut' }}
               className="relative flex items-center justify-center"
             >
-              <PhoneIllustration />
+              <div data-hero="phone" className="w-full">
+                <PhoneIllustration />
+              </div>
             </motion.div>
           </div>
         </div>
