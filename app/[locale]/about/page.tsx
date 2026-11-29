@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { useLocale, useTranslations } from 'next-intl'
 import { getTranslations } from 'next-intl/server'
+import Image from 'next/image'
 import { Heart, Shield, TrendingUp, MapPin } from 'lucide-react'
 import AnimateIn from '@/components/shared/AnimateIn'
 import ComplianceBadges from '@/components/shared/ComplianceBadges'
@@ -52,10 +53,19 @@ export default function AboutPage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <AnimateIn direction="left">
-              {/* Founder avatar */}
+              {/* Founder photo */}
               <div className="relative">
-                <div className="w-64 h-64 sm:w-80 sm:h-80 mx-auto rounded-card bg-hero-gradient flex items-center justify-center shadow-card-hover">
-                  <span className="text-white font-extrabold text-8xl font-heading opacity-90">E</span>
+                <div className="relative w-72 h-80 sm:w-80 sm:h-[22rem] mx-auto rounded-card overflow-hidden shadow-card-hover">
+                  <Image
+                    src="/images/ernest-fonjie-founder.webp"
+                    alt={locale === 'fr'
+                      ? 'Ernest Fonjie, fondateur et chef de la direction de Dabrily'
+                      : 'Ernest Fonjie, Founder & CEO of Dabrily'}
+                    fill
+                    sizes="(min-width: 640px) 320px, 288px"
+                    className="object-cover object-top"
+                    priority
+                  />
                 </div>
                 {/* Floating badge */}
                 <div className="absolute -bottom-6 left-1/2 -translate-x-1/2 bg-white rounded-card shadow-card px-6 py-3 border border-border text-center whitespace-nowrap">
@@ -67,7 +77,7 @@ export default function AboutPage() {
 
             <AnimateIn delay={0.15} direction="right">
               <h2 className="font-heading text-[clamp(1.75rem,3vw,2.5rem)] font-bold text-textPrimary mb-6">
-                The story behind Dabrily
+                {locale === 'fr' ? 'L’histoire derrière Dabrily' : 'The story behind Dabrily'}
               </h2>
               <p className="text-textSecondary text-lg leading-[1.8]">{t('founder.story')}</p>
             </AnimateIn>

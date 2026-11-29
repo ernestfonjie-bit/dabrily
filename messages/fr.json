@@ -12,87 +12,107 @@
   },
   "hero": {
     "headline": "Votre entreprise, toujours disponible.",
-    "subheadline": "Réceptionniste IA, automatisation marketing, réseaux sociaux et référencement pour les PME de l'Ontario et du Québec.",
+    "subheadline": "Une réceptionniste IA bilingue qui répond à chaque appel 24h/24, prend les rendez-vous et vous envoie les détails par texto, pour les PME de l'Ontario et du Québec.",
     "cta1": "Réserver une démo gratuite",
     "cta2": "Voir comment ça marche",
     "badge": "Ontario & Québec",
     "available": "Disponible 24h/24"
   },
   "proofStrip": {
-    "items": ["Disponible 24h/24", "Ontario & Québec", "Réceptionniste IA", "Automatisation marketing", "Référencement local", "Réseaux sociaux", "Service bilingue", "Confidentialité dès la conception", "Consentement LCAP intégré", "Conçu pour la Loi 25"]
+    "items": [
+      "Réponse aux appels 24h/24",
+      "Français et anglais",
+      "Prise de rendez-vous",
+      "Appels après les heures et en débordement",
+      "Appels urgents transférés",
+      "Résumé par texto après chaque appel",
+      "Mise en place en quelques jours",
+      "Confidentialité dès la conception",
+      "Ontario & Québec"
+    ]
   },
   "problemSolution": {
     "label": "Le problème et la solution",
-    "heading": "Arrêtez de perdre des clients à cause des appels manqués.",
+    "heading": "Arrêtez de perdre des clients à cause d'appels manqués.",
     "problem": {
       "title": "Le problème",
-      "body": "Chaque appel manqué, courriel sans réponse et fiche invisible vous coûte un client. En tant que propriétaire de PME, vous ne pouvez pas être partout à la fois.",
+      "body": "Quand vous êtes avec un client, sur un chantier ou fermé pour la journée, les appels vont à la messagerie vocale. La plupart des gens ne laissent pas de message : ils appellent l'entreprise suivante.",
       "counterLabel": "Prospects perdus aujourd'hui"
     },
     "solution": {
       "title": "La solution Dabrily",
-      "body": "Dabrily déploie des outils IA qui travaillent 24h/24 — répondre aux appels, nourrir les prospects, gérer votre présence en ligne, pour que vous puissiez vous concentrer sur votre cœur de métier.",
-      "counterLabel": "Prospects capturés"
+      "body": "La réceptionniste IA de Dabrily répond à chaque appel, jour et nuit, en français ou en anglais. Elle répond aux questions, prend le rendez-vous et vous envoie un résumé, pour que vous restiez concentré sur votre travail.",
+      "counterLabel": "Prospects captés"
     }
   },
   "services": {
-    "sectionLabel": "Ce que nous faisons",
-    "heading": "Quatre services. Un seul système.",
-    "subheading": "Tout ce dont votre entreprise a besoin pour ne plus jamais manquer un client.",
-    "learnMore": "En savoir plus",
+    "sectionLabel": "La réceptionniste IA",
+    "heading": "Chaque appel répondu. Chaque client bien accueilli.",
+    "subheading": "Une réceptionniste qui ne prend jamais de pause, configurée et gérée pour vous.",
+    "addOnsTitle": "Besoin de plus que les appels?",
+    "addOnsBody": "L'automatisation des suivis, les réseaux sociaux et le référencement local peuvent s'ajouter plus tard, seulement si votre entreprise en a besoin.",
+    "addOnsLink": "Voir les services complémentaires",
     "items": [
       {
-        "id": "ai-receptionist",
-        "title": "Réceptionniste IA",
-        "description": "Répond à chaque appel 24h/24, réserve des rendez-vous, gère les FAQ et achemine les appels urgents — en anglais et en français.",
-        "color": "primary"
+        "id": "answer",
+        "title": "Répond à chaque appel, 24h/24",
+        "description": "Le soir, la fin de semaine ou quand vous êtes occupé : chaque appelant parle à une voix accueillante et professionnelle, pas à une boîte vocale."
       },
       {
-        "id": "marketing-automation",
-        "title": "Automatisation marketing",
-        "description": "Séquences de suivi automatisées, campagnes de nurturing et marketing par courriel conforme au LCAP qui fonctionne pendant que vous dormez.",
-        "color": "accent"
+        "id": "book",
+        "title": "Prend les rendez-vous",
+        "description": "Vérifie vos disponibilités et réserve le rendez-vous, ou envoie votre lien de réservation et note une demande de rappel."
       },
       {
-        "id": "social-media",
-        "title": "Réseaux sociaux & contenu",
-        "description": "Production et publication de contenu à service complet sur Facebook, Instagram, TikTok, LinkedIn et X — original et à votre image.",
-        "color": "secondary"
+        "id": "bilingual",
+        "title": "Français et anglais",
+        "description": "Parle à chaque appelant dans sa langue, avec un français québécois naturel pour votre clientèle francophone."
       },
       {
-        "id": "seo",
-        "title": "Référencement & visibilité locale",
-        "description": "Fiche Google, création de citations, stratégie de mots-clés bilingue et génération d'avis pour dominer la recherche locale.",
-        "color": "purple"
+        "id": "route",
+        "title": "Appels urgents et résumés par texto",
+        "description": "Les appels urgents vous sont transférés immédiatement, et vous recevez un résumé par texto après chaque appel."
       }
     ]
   },
   "howItWorks": {
     "sectionLabel": "Le processus",
-    "heading": "Opérationnel en quelques jours, pas des mois.",
+    "heading": "Opérationnel en quelques jours, pas en quelques mois.",
     "steps": [
       {
         "number": "01",
         "title": "Réservez une démo gratuite",
-        "description": "Parlez-nous de votre entreprise lors d'un appel de 20 minutes. Nous identifierons exactement quels services auront le plus grand impact."
+        "description": "En 20 minutes, nous regardons comment vos appels sont gérés aujourd'hui et où des clients vous échappent."
       },
       {
         "number": "02",
-        "title": "Nous gérons la configuration",
-        "description": "Notre équipe configure tout — scripts IA, flux CRM, calendriers de contenu, profils SEO — adapté à votre entreprise."
+        "title": "Nous configurons tout",
+        "description": "Nous rédigeons votre accueil, vos FAQ, vos règles de réservation et l'acheminement des appels, en français et en anglais, et vous approuvez des appels tests avant la mise en ligne."
       },
       {
         "number": "03",
-        "title": "Votre entreprise croît",
-        "description": "Détendez-vous et regardez les prospects affluer. Des rapports mensuels vous tiennent informé. Nous continuons à optimiser. Vous continuez à croître."
+        "title": "Votre téléphone est couvert",
+        "description": "Chaque appel reçoit une réponse. Un rapport mensuel montre les appels traités et les rendez-vous pris, et nous continuons d'ajuster le tout pour vous."
       }
     ]
   },
   "stats": {
     "items": [
-      { "value": "24", "suffix": "h/24", "label": "Toujours disponible" },
-      { "value": "4", "suffix": "", "label": "Lignes de service" },
-      { "value": "2", "suffix": "", "label": "Provinces desservies" }
+      {
+        "value": "24",
+        "suffix": "/7",
+        "label": "Toujours disponible"
+      },
+      {
+        "value": "2",
+        "suffix": "",
+        "label": "Langues : FR et EN"
+      },
+      {
+        "value": "2",
+        "suffix": "",
+        "label": "Provinces desservies"
+      }
     ]
   },
   "signUpStrip": {
@@ -101,9 +121,9 @@
     "cta": "Créer votre compte gratuit"
   },
   "ctaBanner": {
-    "heading": "Arrêtez de perdre des clients à cause des appels manqués.",
-    "subheading": "Réservez votre appel de découverte gratuit de 20 minutes aujourd'hui. Sans engagement, sans pression.",
-    "cta": "Réserver votre démo gratuite de 20 minutes"
+    "heading": "Arrêtez de perdre des clients à cause d'appels manqués.",
+    "subheading": "Réservez votre démo gratuite de 20 minutes et écoutez la réceptionniste IA répondre à un appel pour une entreprise comme la vôtre.",
+    "cta": "Réserver ma démo gratuite de 20 minutes"
   },
   "footer": {
     "tagline": "Votre entreprise, toujours disponible.",
@@ -111,9 +131,23 @@
     "companyTitle": "Entreprise",
     "legalTitle": "Légal",
     "copyright": "© 2026 Dabrily. Ontario & Québec, Canada",
-    "services": ["Réceptionniste IA", "Automatisation marketing", "Réseaux sociaux & contenu", "Référencement & visibilité locale"],
-    "company": ["À propos", "Études de cas", "Blogue", "Contact"],
-    "legal": ["Politique de confidentialité", "Conditions d'utilisation", "Politique des témoins"],
+    "services": [
+      "Réceptionniste IA",
+      "Automatisation marketing",
+      "Réseaux sociaux & contenu",
+      "Référencement & visibilité locale"
+    ],
+    "company": [
+      "À propos",
+      "Études de cas",
+      "Blogue",
+      "Contact"
+    ],
+    "legal": [
+      "Politique de confidentialité",
+      "Conditions d'utilisation",
+      "Politique des témoins"
+    ],
     "compliance": "Conçu selon la LPRPDE · Loi 25 · LCAP"
   },
   "cookieBanner": {
@@ -275,7 +309,14 @@
       "heading": "Ce que Dabrily ferait pour une entreprise comme la vôtre.",
       "subheading": "Exemples illustratifs de problèmes courants dans les secteurs de l'Ontario et du Québec, et de la façon dont nous configurerions Dabrily pour les résoudre. Il ne s'agit pas de résultats de clients."
     },
-    "filters": ["Tous", "Dentaire & médical", "Restaurant", "Salon & Spa", "Juridique", "CVAC & métiers"],
+    "filters": [
+      "Tous",
+      "Dentaire & médical",
+      "Restaurant",
+      "Salon & Spa",
+      "Juridique",
+      "CVAC & métiers"
+    ],
     "studies": [
       {
         "industry": "Dentaire & médical",
@@ -283,7 +324,10 @@
         "problem": "Exemple : une clinique dentaire familiale dont les demandes de rendez-vous après les heures vont à la messagerie vocale, et dont le personnel peine à rappeler tout le monde le lendemain matin.",
         "solution": "Réceptionniste IA + automatisation marketing. Les appels sont répondus 24h/24, l'appelant reçoit un lien de réservation ou une demande de rappel est enregistrée, et des rappels automatisés réduisent les absences.",
         "outcome": "Saisir les demandes de rendez-vous après les heures au lieu de les perdre",
-        "services": ["Réceptionniste IA", "Automatisation marketing"]
+        "services": [
+          "Réceptionniste IA",
+          "Automatisation marketing"
+        ]
       },
       {
         "industry": "Restaurant",
@@ -291,7 +335,11 @@
         "problem": "Exemple : un bistro montréalais qui manque des appels de réservation le week-end aux heures de pointe et qui est difficile à trouver sur Google Maps.",
         "solution": "Réceptionniste IA + réseaux sociaux + SEO. Contenu en français, optimisation de la Fiche Google et réponse aux appels 24h/24 pour les réservations.",
         "outcome": "Répondre à chaque appel de réservation et améliorer la visibilité locale",
-        "services": ["Réceptionniste IA", "Réseaux sociaux & contenu", "Référencement & visibilité locale"]
+        "services": [
+          "Réceptionniste IA",
+          "Réseaux sociaux & contenu",
+          "Référencement & visibilité locale"
+        ]
       },
       {
         "industry": "Salon & Spa",
@@ -299,7 +347,11 @@
         "problem": "Exemple : un salon de coiffure aux absences fréquentes, qui dépend du bouche-à-oreille et perd de nouveaux clients au profit de concurrents mieux référencés.",
         "solution": "Réceptionniste IA + automatisation marketing + SEO. Rappels de rendez-vous automatisés, création de citations locales et campagnes de réactivation pour les clients inactifs.",
         "outcome": "Moins d'absences et plus de nouveaux clients grâce à la recherche locale",
-        "services": ["Réceptionniste IA", "Automatisation marketing", "Référencement & visibilité locale"]
+        "services": [
+          "Réceptionniste IA",
+          "Automatisation marketing",
+          "Référencement & visibilité locale"
+        ]
       },
       {
         "industry": "Juridique",
@@ -307,7 +359,12 @@
         "problem": "Exemple : un cabinet en droit de l'immigration qui manque les demandes après 17 h et le week-end, sans système de suivi des formulaires web.",
         "solution": "Suite complète. Réceptionniste IA pour l'accueil après les heures, automatisation marketing pour le suivi des prospects et stratégie SEO pour les recherches locales en droit de l'immigration.",
         "outcome": "Saisir les demandes après les heures et assurer le suivi de chaque prospect web",
-        "services": ["Réceptionniste IA", "Automatisation marketing", "Référencement & visibilité locale", "Réseaux sociaux & contenu"]
+        "services": [
+          "Réceptionniste IA",
+          "Automatisation marketing",
+          "Référencement & visibilité locale",
+          "Réseaux sociaux & contenu"
+        ]
       }
     ],
     "disclaimer": "Ce sont des exemples illustratifs, et non des résultats de vrais clients. Les résultats varient selon l'entreprise, le marché et les services choisis.",
@@ -322,7 +379,14 @@
       "heading": "Conseils en automatisation IA pour les entreprises de l'Ontario et du Québec.",
       "subheading": "Guides pratiques, nouvelles du secteur et stratégies de croissance — en anglais et en français."
     },
-    "categories": ["Tous", "Réceptionniste IA", "Automatisation marketing", "Référencement", "Entreprises ontariennes", "Entreprises québécoises"],
+    "categories": [
+      "Tous",
+      "Réceptionniste IA",
+      "Automatisation marketing",
+      "Référencement",
+      "Entreprises ontariennes",
+      "Entreprises québécoises"
+    ],
     "readMore": "Lire l'article",
     "subscribe": {
       "heading": "Recevez des conseils de croissance gratuits dans votre boîte courriel.",

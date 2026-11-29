@@ -12,58 +12,66 @@
   },
   "hero": {
     "headline": "Your business, always available.",
-    "subheadline": "AI receptionist, marketing automation, social media & SEO for Ontario & Québec small businesses.",
+    "subheadline": "A bilingual AI receptionist that answers every call 24/7, books appointments and texts you the details, for Ontario & Québec small businesses.",
     "cta1": "Book a Free Demo",
     "cta2": "Watch How It Works",
     "badge": "Ontario & Québec",
     "available": "Available 24/7"
   },
   "proofStrip": {
-    "items": ["24/7 Availability", "Ontario & Québec", "AI Receptionist", "Marketing Automation", "SEO & Local Search", "Social Media", "Bilingual Service", "Privacy-First Setup", "CASL Consent Built In", "Designed for Law 25"]
+    "items": [
+      "24/7 Call Answering",
+      "English & French",
+      "Appointment Booking",
+      "After-Hours & Overflow Calls",
+      "Urgent Calls Transferred",
+      "SMS Recap After Every Call",
+      "Set Up in Days",
+      "Privacy-First Setup",
+      "Ontario & Québec"
+    ]
   },
   "problemSolution": {
     "label": "The Problem & Solution",
     "heading": "Stop losing customers to missed calls.",
     "problem": {
       "title": "The problem",
-      "body": "Every missed call, unanswered email, and invisible listing costs you a customer. As a small business owner, you can't be everywhere at once.",
+      "body": "When you're with a client, on a job or closed for the day, calls go to voicemail. Most callers don't leave a message. They call the next business on the list.",
       "counterLabel": "Leads lost today"
     },
     "solution": {
       "title": "The Dabrily solution",
-      "body": "Dabrily deploys AI tools that work 24/7 — answering calls, nurturing leads, managing your online presence, so you can focus on what you do best.",
+      "body": "Dabrily's AI receptionist picks up every call, day or night, in English or French. It answers questions, books the appointment and sends you a summary, so you can focus on the work in front of you.",
       "counterLabel": "Leads captured"
     }
   },
   "services": {
-    "sectionLabel": "What We Do",
-    "heading": "Four services. One system.",
-    "subheading": "Everything your business needs to never miss a customer again.",
-    "learnMore": "Learn more",
+    "sectionLabel": "The AI Receptionist",
+    "heading": "Every call answered. Every caller looked after.",
+    "subheading": "A receptionist that never takes a break, set up and managed for you.",
+    "addOnsTitle": "Need more than calls?",
+    "addOnsBody": "Follow-up automation, social media and local SEO can be added later, only if your business needs them.",
+    "addOnsLink": "See add-on services",
     "items": [
       {
-        "id": "ai-receptionist",
-        "title": "AI Receptionist",
-        "description": "Answers every call 24/7, books appointments, handles FAQs and routes urgent calls — in English and French.",
-        "color": "primary"
+        "id": "answer",
+        "title": "Answers every call, 24/7",
+        "description": "After hours, weekends and when you're busy: every caller reaches a friendly, professional voice instead of voicemail."
       },
       {
-        "id": "marketing-automation",
-        "title": "Marketing Automation",
-        "description": "Automated follow-up sequences, lead nurture campaigns and CASL-compliant email marketing that works while you sleep.",
-        "color": "accent"
+        "id": "book",
+        "title": "Books appointments",
+        "description": "Checks your availability and books the caller in, or sends them your booking link and logs a callback request."
       },
       {
-        "id": "social-media",
-        "title": "Social Media & Content",
-        "description": "Full-service content production and publishing across Facebook, Instagram, TikTok, LinkedIn and X — original and on-brand.",
-        "color": "secondary"
+        "id": "bilingual",
+        "title": "English and French",
+        "description": "Speaks to each caller in their language, with natural Québec French for your francophone customers."
       },
       {
-        "id": "seo",
-        "title": "SEO & Local Search",
-        "description": "Google Business Profile, citation building, bilingual keyword strategy and review generation to dominate local search.",
-        "color": "purple"
+        "id": "route",
+        "title": "Urgent calls and SMS recaps",
+        "description": "Urgent calls are transferred to you right away, and you get a text summary after every call."
       }
     ]
   },
@@ -74,25 +82,37 @@
       {
         "number": "01",
         "title": "Book a free demo",
-        "description": "Tell us about your business in a 20-minute call. We'll identify exactly which services will make the biggest impact."
+        "description": "In a 20-minute call, we look at how your calls are handled today and where customers slip through."
       },
       {
         "number": "02",
-        "title": "We handle the setup",
-        "description": "Our team configures everything — AI scripts, CRM flows, social calendars, SEO profiles — tailored to your business."
+        "title": "We set everything up",
+        "description": "We write your greeting, FAQs, booking rules and call routing, in English and French, and you approve test calls before going live."
       },
       {
         "number": "03",
-        "title": "Your business grows",
-        "description": "Sit back and watch leads roll in. Monthly reports keep you informed. We keep optimising. You keep growing."
+        "title": "Your phone is covered",
+        "description": "Every call gets answered. A monthly report shows calls handled and appointments booked, and we keep tuning it for you."
       }
     ]
   },
   "stats": {
     "items": [
-      { "value": "24", "suffix": "/7", "label": "Always Available" },
-      { "value": "4", "suffix": "", "label": "Service Lines" },
-      { "value": "2", "suffix": "", "label": "Provinces Served" }
+      {
+        "value": "24",
+        "suffix": "/7",
+        "label": "Always Available"
+      },
+      {
+        "value": "2",
+        "suffix": "",
+        "label": "Languages: EN & FR"
+      },
+      {
+        "value": "2",
+        "suffix": "",
+        "label": "Provinces Served"
+      }
     ]
   },
   "signUpStrip": {
@@ -102,7 +122,7 @@
   },
   "ctaBanner": {
     "heading": "Stop losing customers to missed calls.",
-    "subheading": "Book your free 20-minute discovery call today. No commitment, no pressure.",
+    "subheading": "Book your free 20-minute demo and hear the AI receptionist answer a call for a business like yours.",
     "cta": "Book Your Free 20-Minute Demo"
   },
   "footer": {
@@ -111,9 +131,23 @@
     "companyTitle": "Company",
     "legalTitle": "Legal",
     "copyright": "© 2026 Dabrily. Ontario & Québec, Canada",
-    "services": ["AI Receptionist", "Marketing Automation", "Social Media & Content", "SEO & Local Search"],
-    "company": ["About", "Case Studies", "Blog", "Contact"],
-    "legal": ["Privacy Policy", "Terms of Service", "Cookie Policy"],
+    "services": [
+      "AI Receptionist",
+      "Marketing Automation",
+      "Social Media & Content",
+      "SEO & Local Search"
+    ],
+    "company": [
+      "About",
+      "Case Studies",
+      "Blog",
+      "Contact"
+    ],
+    "legal": [
+      "Privacy Policy",
+      "Terms of Service",
+      "Cookie Policy"
+    ],
     "compliance": "Designed around PIPEDA · Law 25 · CASL"
   },
   "cookieBanner": {
@@ -275,7 +309,14 @@
       "heading": "What Dabrily would do for a business like yours.",
       "subheading": "Illustrative examples of common problems in Ontario and Québec industries, and how we would set Dabrily up to solve them. These are not client results."
     },
-    "filters": ["All", "Dental & Medical", "Restaurant", "Salon & Spa", "Legal", "HVAC & Trades"],
+    "filters": [
+      "All",
+      "Dental & Medical",
+      "Restaurant",
+      "Salon & Spa",
+      "Legal",
+      "HVAC & Trades"
+    ],
     "studies": [
       {
         "industry": "Dental & Medical",
@@ -283,7 +324,10 @@
         "problem": "Example: a family dental clinic where after-hours booking requests go to voicemail, and staff struggle to return every call the next morning.",
         "solution": "AI Receptionist + Marketing Automation. Calls are answered 24/7, callers get a booking link or a callback request is logged, and automated reminders reduce no-shows.",
         "outcome": "Capture after-hours booking requests instead of losing them to voicemail",
-        "services": ["AI Receptionist", "Marketing Automation"]
+        "services": [
+          "AI Receptionist",
+          "Marketing Automation"
+        ]
       },
       {
         "industry": "Restaurant",
@@ -291,7 +335,11 @@
         "problem": "Example: a Montréal bistro that misses weekend reservation calls during peak kitchen hours and is hard to find on Google Maps.",
         "solution": "AI Receptionist + Social Media + SEO. French-language content, Google Business Profile optimisation, and 24/7 call answering for reservations.",
         "outcome": "Answer every reservation call and improve local search visibility",
-        "services": ["AI Receptionist", "Social Media & Content", "SEO & Local Search"]
+        "services": [
+          "AI Receptionist",
+          "Social Media & Content",
+          "SEO & Local Search"
+        ]
       },
       {
         "industry": "Salon & Spa",
@@ -299,7 +347,11 @@
         "problem": "Example: a hair salon with frequent no-shows that relies on word-of-mouth and loses new clients to competitors with stronger local search.",
         "solution": "AI Receptionist + Marketing Automation + SEO. Automated appointment reminders, local citation building, and re-engagement campaigns for lapsed clients.",
         "outcome": "Fewer no-shows and more new clients found through search",
-        "services": ["AI Receptionist", "Marketing Automation", "SEO & Local Search"]
+        "services": [
+          "AI Receptionist",
+          "Marketing Automation",
+          "SEO & Local Search"
+        ]
       },
       {
         "industry": "Legal",
@@ -307,7 +359,12 @@
         "problem": "Example: an immigration law office that misses inquiries after 5pm and on weekends, with no follow-up system for web form submissions.",
         "solution": "Full Suite. AI Receptionist for after-hours intake, Marketing Automation for lead follow-up, and an SEO strategy for local immigration law searches.",
         "outcome": "Capture after-hours inquiries and follow up on every web lead",
-        "services": ["AI Receptionist", "Marketing Automation", "SEO & Local Search", "Social Media & Content"]
+        "services": [
+          "AI Receptionist",
+          "Marketing Automation",
+          "SEO & Local Search",
+          "Social Media & Content"
+        ]
       }
     ],
     "disclaimer": "These are illustrative examples, not results from real clients. Outcomes vary by business, market and service mix.",
@@ -322,7 +379,14 @@
       "heading": "AI automation tips for Ontario & Québec businesses.",
       "subheading": "Practical guides, industry news and growth strategies — in English and French."
     },
-    "categories": ["All", "AI Receptionist", "Marketing Automation", "SEO", "Ontario Business", "Québec Business"],
+    "categories": [
+      "All",
+      "AI Receptionist",
+      "Marketing Automation",
+      "SEO",
+      "Ontario Business",
+      "Québec Business"
+    ],
     "readMore": "Read article",
     "subscribe": {
       "heading": "Get free growth tips in your inbox.",

@@ -17,8 +17,8 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: 'hero' })
   return {
     title: locale === 'fr'
-      ? "Dabrily — Automatisation IA pour PME de l’Ontario et du Québec"
-      : 'Dabrily — AI Automation for Ontario & Québec Businesses',
+      ? 'Dabrily — Réceptionniste IA bilingue pour les PME de l’Ontario et du Québec'
+      : 'Dabrily — Bilingual AI Receptionist for Ontario & Québec Businesses',
     description: t('subheadline'),
   }
 }
