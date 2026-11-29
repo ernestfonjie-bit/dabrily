@@ -46,14 +46,15 @@ function CookiesContentEn() {
       </table>
 
       <h3>Analytics Cookies (Optional)</h3>
-      <p>We use Netlify Analytics, which is a cookie-free analytics solution. No analytics cookies are set by default.</p>
+      <p>We do not currently use analytics cookies on this website.</p>
 
       <h3>Marketing Cookies (Optional)</h3>
-      <p>If you consent, third-party tools such as Zoho SalesIQ may set cookies for chat functionality and visitor tracking.</p>
+      <p>If you consent, third-party tools such as Zoho SalesIQ and the Meta Pixel may set cookies for chat, visitor tracking and ad measurement.</p>
       <table>
         <thead><tr><th>Tool</th><th>Purpose</th><th>Provider</th></tr></thead>
         <tbody>
           <tr><td>Zoho SalesIQ</td><td>Live chat and visitor tracking</td><td>Zoho Corporation</td></tr>
+          <tr><td>Meta Pixel</td><td>Measuring visits from Facebook and Instagram ads</td><td>Meta Platforms</td></tr>
         </tbody>
       </table>
 
@@ -78,10 +79,10 @@ function CookiesContentFr() {
       <p>Ces témoins sont essentiels au fonctionnement du site et ne peuvent pas être désactivés.</p>
 
       <h3>Témoins analytiques (optionnels)</h3>
-      <p>Nous utilisons Netlify Analytics, une solution d&rsquo;analyse sans témoin. Aucun témoin analytique n&rsquo;est défini par défaut.</p>
+      <p>Nous n&rsquo;utilisons actuellement aucun témoin analytique sur ce site.</p>
 
       <h3>Témoins marketing (optionnels)</h3>
-      <p>Si vous y consentez, des outils tiers tels que Zoho SalesIQ peuvent définir des témoins pour la fonctionnalité de clavardage.</p>
+      <p>Si vous y consentez, des outils tiers tels que Zoho SalesIQ et le pixel Meta peuvent définir des témoins pour le clavardage, le suivi des visites et la mesure des publicités.</p>
 
       <h2>Gérer vos préférences</h2>
       <p>Vous pouvez gérer vos préférences en matière de témoins à tout moment via la bannière de consentement ou en effaçant le stockage de votre navigateur.</p>

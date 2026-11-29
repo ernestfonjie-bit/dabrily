@@ -19,7 +19,7 @@
     "available": "Disponible 24h/24"
   },
   "proofStrip": {
-    "items": ["Disponible 24h/24", "Ontario & Québec", "Réceptionniste IA", "Automatisation marketing", "Référencement local", "Réseaux sociaux", "Service bilingue", "Conforme LPRPSP", "Conforme LCAP", "Loi 25 prête"]
+    "items": ["Disponible 24h/24", "Ontario & Québec", "Réceptionniste IA", "Automatisation marketing", "Référencement local", "Réseaux sociaux", "Service bilingue", "Confidentialité dès la conception", "Consentement LCAP intégré", "Conçu pour la Loi 25"]
   },
   "problemSolution": {
     "label": "Le problème et la solution",
@@ -95,30 +95,6 @@
       { "value": "2", "suffix": "", "label": "Provinces desservies" }
     ]
   },
-  "testimonials": {
-    "sectionLabel": "Témoignages",
-    "heading": "Des entreprises qui ne ratent jamais une occasion.",
-    "items": [
-      {
-        "quote": "Depuis que nous utilisons la réceptionniste IA de Dabrily, nous n'avons manqué aucune réservation en dehors des heures d'ouverture. Notre accueil de patients a augmenté de 40% le premier mois.",
-        "name": "Dr. M. Tremblay",
-        "business": "Clinique dentaire",
-        "province": "QC"
-      },
-      {
-        "quote": "L'automatisation marketing me soulage énormément. Chaque nouvelle demande est suivie automatiquement, et nous avons constaté une vraie amélioration du taux de présence.",
-        "name": "Sarah K.",
-        "business": "Salon & Spa",
-        "province": "ON"
-      },
-      {
-        "quote": "Notre classement Google est passé de la 3e à la 1re page en 90 jours. La stratégie SEO bilingue a vraiment fait la différence sur le marché montréalais.",
-        "name": "J. Okafor",
-        "business": "Cabinet juridique",
-        "province": "QC"
-      }
-    ]
-  },
   "signUpStrip": {
     "heading": "Prêt à commencer?",
     "subheading": "Inscription en moins de 2 minutes. Aucune carte de crédit requise.",
@@ -134,11 +110,11 @@
     "servicesTitle": "Services",
     "companyTitle": "Entreprise",
     "legalTitle": "Légal",
-    "copyright": "© 2025 Dabrily. Ontario & Québec, Canada",
+    "copyright": "© 2026 Dabrily. Ontario & Québec, Canada",
     "services": ["Réceptionniste IA", "Automatisation marketing", "Réseaux sociaux & contenu", "Référencement & visibilité locale"],
     "company": ["À propos", "Études de cas", "Blogue", "Contact"],
     "legal": ["Politique de confidentialité", "Conditions d'utilisation", "Politique des témoins"],
-    "compliance": "LPRPSP · Loi 25 · LCAP · LPRPS"
+    "compliance": "Conçu selon la LPRPDE · Loi 25 · LCAP"
   },
   "cookieBanner": {
     "message": "Nous utilisons des témoins pour améliorer votre expérience. Les témoins nécessaires sont toujours actifs.",
@@ -160,7 +136,7 @@
         "id": "ai-receptionist",
         "title": "Réceptionniste IA",
         "tagline": "Ne manquez plus jamais un appel. Jamais.",
-        "description": "La réceptionniste IA de Dabrily répond à chaque appel entrant — 24 heures sur 24, 7 jours sur 7 — avec une voix professionnelle à votre image. Elle réserve des rendez-vous, gère les questions fréquentes, achemine les appels urgents vers vous et envoie des suivis SMS automatisés. Entièrement bilingue en anglais et en français, et conforme à la LPRPS pour les clients du secteur de la santé en Ontario.",
+        "description": "La réceptionniste IA de Dabrily répond à chaque appel entrant — 24 heures sur 24, 7 jours sur 7 — avec une voix professionnelle à votre image. Elle réserve des rendez-vous, gère les questions fréquentes, achemine les appels urgents vers vous et envoie des suivis SMS automatisés. Entièrement bilingue en anglais et en français. Pour les clients du secteur de la santé en Ontario, elle est configurée en tenant compte de la LPRPS : aucun renseignement de santé n'est conservé, et chaque clinique signe avec nous une entente de traitement des données.",
         "features": [
           "Réponse instantanée avec une voix professionnelle à votre image",
           "Réservation de rendez-vous en temps réel avec synchronisation d'agenda",
@@ -168,7 +144,7 @@
           "Escalade des appels urgents vers le propriétaire ou le personnel de garde",
           "Suivi SMS automatisé après chaque appel",
           "Bilingue: anglais et français",
-          "Conforme à la LPRPS pour les clients du domaine médical et dentaire"
+          "Protection des données de santé et entente de traitement des données signée pour les cliniques"
         ],
         "idealClient": "Cliniques dentaires et médicales, cabinets juridiques, restaurants, salons de coiffure, CVAC et métiers — toute entreprise qui perd des revenus lorsque les appels restent sans réponse.",
         "color": "primary"
@@ -270,7 +246,7 @@
       },
       {
         "title": "Confiance",
-        "description": "Nous gérons les données de vos clients avec le même soin que vous. LPRPSP, Loi 25, LCAP, LPRPS — la conformité n'est pas négociable."
+        "description": "Nous gérons les données de vos clients avec le même soin que vous. Nous concevons chaque système selon la LPRPDE, la Loi 25, la LCAP et la LPRPS, et nous vous disons clairement où vont vos données."
       },
       {
         "title": "Résultats",
@@ -281,62 +257,62 @@
       "heading": "Fiers de servir l'Ontario et le Québec",
       "ontario": {
         "title": "Ontario",
-        "description": "De Toronto et la RGT à Ottawa, Brampton, Mississauga et au-delà — nous servons la communauté PME diversifiée de l'Ontario avec des services conformes à la LPRPSP et à la LPRPS."
+        "description": "De Toronto et la RGT à Ottawa, Brampton, Mississauga et au-delà — nous servons la communauté PME diversifiée de l'Ontario avec des services axés sur la confidentialité, conçus selon la LPRPDE et la LPRPS."
       },
       "quebec": {
         "title": "Québec",
-        "description": "Montréal, Québec et les marchés régionaux — IA bilingue, conformité à la Loi 25 et services français conformes à la Loi 96 pour l'environnement réglementaire unique du Québec."
+        "description": "Montréal, Québec et les marchés régionaux — IA bilingue et services en français d'abord, conçus pour la Loi 25 et la Loi 96 pour l'environnement réglementaire unique du Québec."
       }
     },
     "compliance": {
-      "heading": "Une conformité sur laquelle vous pouvez compter",
-      "subheading": "Nous gérons la complexité réglementaire pour que vous n'ayez pas à le faire."
+      "heading": "Conçu selon les lois canadiennes sur la vie privée",
+      "subheading": "Voici les règles autour desquelles nous concevons nos systèmes et nos processus."
     }
   },
   "caseStudiesPage": {
     "hero": {
-      "label": "Résultats clients",
-      "heading": "Des résultats concrets. De vraies entreprises.",
-      "subheading": "Scénarios illustratifs basés sur les défis que nous résolvons dans les secteurs de l'Ontario et du Québec."
+      "label": "Par secteur d'activité",
+      "heading": "Ce que Dabrily ferait pour une entreprise comme la vôtre.",
+      "subheading": "Exemples illustratifs de problèmes courants dans les secteurs de l'Ontario et du Québec, et de la façon dont nous configurerions Dabrily pour les résoudre. Il ne s'agit pas de résultats de clients."
     },
     "filters": ["Tous", "Dentaire & médical", "Restaurant", "Salon & Spa", "Juridique", "CVAC & métiers"],
     "studies": [
       {
         "industry": "Dentaire & médical",
         "province": "ON",
-        "problem": "Une clinique dentaire familiale à Mississauga perdait 8 à 12 demandes de réservation après les heures d'ouverture chaque semaine parce que les appels allaient à la messagerie vocale. Le personnel n'arrivait pas à gérer les rappels le lendemain matin.",
-        "solution": "Déploiement de la réceptionniste IA + automatisation marketing. Appels répondus 24h/24, rendez-vous pris directement dans l'agenda de la clinique. Taux d'absence traité avec des rappels automatisés.",
-        "outcome": "Augmentation de 42% des nouvelles prises de rendez-vous en 60 jours",
+        "problem": "Exemple : une clinique dentaire familiale dont les demandes de rendez-vous après les heures vont à la messagerie vocale, et dont le personnel peine à rappeler tout le monde le lendemain matin.",
+        "solution": "Réceptionniste IA + automatisation marketing. Les appels sont répondus 24h/24, l'appelant reçoit un lien de réservation ou une demande de rappel est enregistrée, et des rappels automatisés réduisent les absences.",
+        "outcome": "Saisir les demandes de rendez-vous après les heures au lieu de les perdre",
         "services": ["Réceptionniste IA", "Automatisation marketing"]
       },
       {
         "industry": "Restaurant",
         "province": "QC",
-        "problem": "Un bistro populaire à Montréal n'avait aucune présence cohérente sur les réseaux sociaux et était invisible sur Google Maps. Les appels de réservation du week-end étaient fréquemment manqués pendant les heures de pointe en cuisine.",
-        "solution": "Déploiement de réceptionniste IA + réseaux sociaux + SEO. Stratégie de contenu en français, optimisation de la Fiche Google, et réponse aux appels 24h/24 pour les réservations.",
-        "outcome": "Classement Google passé de la 4e à la 1re page en 90 jours",
+        "problem": "Exemple : un bistro montréalais qui manque des appels de réservation le week-end aux heures de pointe et qui est difficile à trouver sur Google Maps.",
+        "solution": "Réceptionniste IA + réseaux sociaux + SEO. Contenu en français, optimisation de la Fiche Google et réponse aux appels 24h/24 pour les réservations.",
+        "outcome": "Répondre à chaque appel de réservation et améliorer la visibilité locale",
         "services": ["Réceptionniste IA", "Réseaux sociaux & contenu", "Référencement & visibilité locale"]
       },
       {
         "industry": "Salon & Spa",
         "province": "ON",
-        "problem": "Un salon de coiffure à Ottawa avait un taux d'absence de 35% pour les rendez-vous, perdait du trafic de passage au profit de concurrents avec un meilleur référencement local, et comptait entièrement sur le bouche-à-oreille pour les nouveaux clients.",
-        "solution": "Déploiement de réceptionniste IA + automatisation marketing + SEO. Rappels de rendez-vous automatisés, création de citations locales et campagnes de réactivation pour les clients inactifs.",
-        "outcome": "Taux d'absence réduit de 35% à 11% en 45 jours",
+        "problem": "Exemple : un salon de coiffure aux absences fréquentes, qui dépend du bouche-à-oreille et perd de nouveaux clients au profit de concurrents mieux référencés.",
+        "solution": "Réceptionniste IA + automatisation marketing + SEO. Rappels de rendez-vous automatisés, création de citations locales et campagnes de réactivation pour les clients inactifs.",
+        "outcome": "Moins d'absences et plus de nouveaux clients grâce à la recherche locale",
         "services": ["Réceptionniste IA", "Automatisation marketing", "Référencement & visibilité locale"]
       },
       {
         "industry": "Juridique",
         "province": "ON",
-        "problem": "Un cabinet d'avocats spécialisé en immigration à Toronto perdait des clients potentiels qui appelaient après 17h ou le week-end — environ 30% de toutes les demandes entrantes — et n'avait pas de système de suivi pour les soumissions de formulaires web.",
-        "solution": "Déploiement de la suite complète. Réceptionniste IA pour l'accueil après les heures, automatisation marketing pour le nurturing des prospects, et stratégie SEO ciblant les mots-clés d'immigration à Toronto.",
-        "outcome": "30% de consultations qualifiées supplémentaires réservées par mois",
+        "problem": "Exemple : un cabinet en droit de l'immigration qui manque les demandes après 17 h et le week-end, sans système de suivi des formulaires web.",
+        "solution": "Suite complète. Réceptionniste IA pour l'accueil après les heures, automatisation marketing pour le suivi des prospects et stratégie SEO pour les recherches locales en droit de l'immigration.",
+        "outcome": "Saisir les demandes après les heures et assurer le suivi de chaque prospect web",
         "services": ["Réceptionniste IA", "Automatisation marketing", "Référencement & visibilité locale", "Réseaux sociaux & contenu"]
       }
     ],
-    "disclaimer": "Ces scénarios sont représentatifs des types de résultats que Dabrily offre. Les résultats spécifiques varient selon l'entreprise, le marché et le mix de services.",
+    "disclaimer": "Ce sont des exemples illustratifs, et non des résultats de vrais clients. Les résultats varient selon l'entreprise, le marché et les services choisis.",
     "cta": {
-      "heading": "Prêt à écrire votre propre histoire de succès?",
+      "heading": "Envie de voir comment cela fonctionnerait pour vous?",
       "button": "Réserver une démo gratuite"
     }
   },
@@ -390,7 +366,7 @@
         },
         {
           "question": "Avec qui vais-je parler?",
-          "answer": "Vous parlerez directement avec Ernest, le fondateur de Dabrily, ou un membre senior de l'équipe qui comprend votre secteur."
+          "answer": "Vous parlerez directement avec Ernest, le fondateur de Dabrily."
         },
         {
           "question": "L'appel peut-il se faire en français?",

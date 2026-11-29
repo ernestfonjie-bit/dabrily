@@ -2,7 +2,7 @@
 
 Production website for **Dabrily**, an AI automation company serving Ontario & Québec small businesses.
 
-**Stack:** Next.js 14 · TypeScript · Tailwind CSS · Framer Motion · next-intl (EN/FR) · Netlify
+**Stack:** Next.js 14 · TypeScript · Tailwind CSS · Framer Motion · next-intl (EN/FR) · Vercel
 
 ---
 
@@ -38,7 +38,7 @@ Copy `.env.local.example` to `.env.local` and fill in your values.
 | `NEXT_PUBLIC_PAYMENTS_ENABLED` | Set `true` when ready to take payments |
 | `ZOHO_SUBSCRIPTIONS_URL` | Zoho Subscriptions → Embed (activate with flag above) |
 
-**All env vars must also be added in Netlify UI:** Site Settings → Environment Variables.
+**All env vars must also be added in Vercel:** Project Settings → Environment Variables.
 
 ---
 
@@ -46,7 +46,7 @@ Copy `.env.local.example` to `.env.local` and fill in your values.
 
 The payment section on `/sign-up` is hidden behind a feature flag. To activate:
 
-1. Set `NEXT_PUBLIC_PAYMENTS_ENABLED=true` in Netlify environment variables
+1. Set `NEXT_PUBLIC_PAYMENTS_ENABLED=true` in Vercel environment variables
 2. Set `ZOHO_SUBSCRIPTIONS_URL` to your Zoho Subscriptions embed URL
 3. Redeploy — no code changes needed
 
@@ -61,7 +61,7 @@ The site is fully bilingual:
 
 All strings live in `messages/en.json` and `messages/fr.json`. The language toggle in the Navbar and Footer switches between locales instantly.
 
-French browser visitors are auto-redirected to `/fr` via a Netlify Edge Function (`netlify/edge-functions/detect-language.ts`).
+Visitors to `/` are sent to `/fr` or `/en` based on their browser language by the next-intl middleware (`middleware.ts`).
 
 ---
 
@@ -87,19 +87,15 @@ Your MDX content here...
 
 ---
 
-## Deploying to Netlify
+## Deploying (Vercel)
 
-1. **Push to GitHub** — create a new repo and push this project
-2. **Connect to Netlify** — New site → Import from Git → select your repo
-3. **Add environment variables** in Netlify UI (Site Settings → Environment Variables)
-4. **Connect domain** — dabrily.com → Site Settings → Domain Management
-5. **Deploy** — Netlify auto-deploys on every push to `main`
+The live site, dabrily.com, is hosted on Vercel and connected to this GitHub repo.
 
-The `netlify.toml` in this repo configures:
-- Build command and publish directory
-- Security headers (PIPEDA / Law 25 compliant)
-- Language detection edge function
-- Root-level locale redirects
+1. **Environment variables** — Vercel → Project Settings → Environment Variables
+2. **Domain** — dabrily.com is managed in Vercel → Project Settings → Domains
+3. **Deploy** — Vercel deploys the production branch on every push; other branches get preview URLs
+
+Security headers (X-Frame-Options, nosniff, Referrer-Policy, Permissions-Policy, HSTS) are set in `next.config.mjs`. Locale detection and redirects are handled by `middleware.ts`.
 
 ---
 
@@ -130,7 +126,7 @@ components/
   blog/                 PostCard, CategoryFilter
 content/blog/           MDX blog posts
 messages/               en.json + fr.json (all UI strings)
-netlify/edge-functions/ Language detection (Deno/Edge runtime)
+middleware.ts           Locale routing + browser-language detection
 ```
 
 ---

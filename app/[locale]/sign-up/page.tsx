@@ -13,11 +13,10 @@ export async function generateMetadata({ params: { locale } }: { params: { local
 }
 
 const BENEFITS = [
-  'No credit card required to sign up',
   'Onboarding call within 1 business day',
   'Cancel anytime — no long-term contract',
   'Bilingual service: English & French',
-  'PIPEDA, Law 25 & CASL compliant',
+  'Designed around PIPEDA, Law 25 & CASL',
 ]
 
 export default function SignUpPage() {

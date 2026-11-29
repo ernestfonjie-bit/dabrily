@@ -19,7 +19,7 @@
     "available": "Available 24/7"
   },
   "proofStrip": {
-    "items": ["24/7 Availability", "Ontario & Québec", "AI Receptionist", "Marketing Automation", "SEO & Local Search", "Social Media", "Bilingual Service", "PHIPA Compliant", "CASL Compliant", "Law 25 Ready"]
+    "items": ["24/7 Availability", "Ontario & Québec", "AI Receptionist", "Marketing Automation", "SEO & Local Search", "Social Media", "Bilingual Service", "Privacy-First Setup", "CASL Consent Built In", "Designed for Law 25"]
   },
   "problemSolution": {
     "label": "The Problem & Solution",
@@ -95,30 +95,6 @@
       { "value": "2", "suffix": "", "label": "Provinces Served" }
     ]
   },
-  "testimonials": {
-    "sectionLabel": "Client Stories",
-    "heading": "Businesses that never miss a beat.",
-    "items": [
-      {
-        "quote": "Since switching to Dabrily's AI receptionist, we haven't missed a single after-hours booking. Our patient intake went up 40% in the first month.",
-        "name": "Dr. M. Tremblay",
-        "business": "Dental Clinic",
-        "province": "QC"
-      },
-      {
-        "quote": "The marketing automation takes a huge load off my plate. Every new inquiry gets followed up automatically, and we've seen a real jump in show rates.",
-        "name": "Sarah K.",
-        "business": "Hair Salon & Spa",
-        "province": "ON"
-      },
-      {
-        "quote": "Our Google ranking went from page 3 to page 1 within 90 days. The bilingual SEO strategy made a real difference in our Montréal market.",
-        "name": "J. Okafor",
-        "business": "Law Office",
-        "province": "QC"
-      }
-    ]
-  },
   "signUpStrip": {
     "heading": "Ready to get started?",
     "subheading": "Sign up in under 2 minutes. No credit card required.",
@@ -134,11 +110,11 @@
     "servicesTitle": "Services",
     "companyTitle": "Company",
     "legalTitle": "Legal",
-    "copyright": "© 2025 Dabrily. Ontario & Québec, Canada",
+    "copyright": "© 2026 Dabrily. Ontario & Québec, Canada",
     "services": ["AI Receptionist", "Marketing Automation", "Social Media & Content", "SEO & Local Search"],
     "company": ["About", "Case Studies", "Blog", "Contact"],
     "legal": ["Privacy Policy", "Terms of Service", "Cookie Policy"],
-    "compliance": "PIPEDA · Law 25 · CASL · PHIPA"
+    "compliance": "Designed around PIPEDA · Law 25 · CASL"
   },
   "cookieBanner": {
     "message": "We use cookies to improve your experience. Necessary cookies are always active.",
@@ -160,7 +136,7 @@
         "id": "ai-receptionist",
         "title": "AI Receptionist",
         "tagline": "Never miss another call. Ever.",
-        "description": "Dabrily's AI Receptionist answers every inbound call — 24 hours a day, 7 days a week — in a professional branded voice. It books appointments, handles frequently asked questions, routes urgent calls to you, and sends automated SMS follow-ups. Fully bilingual in English and French, and PHIPA-compliant for Ontario healthcare clients.",
+        "description": "Dabrily's AI Receptionist answers every inbound call — 24 hours a day, 7 days a week — in a professional branded voice. It books appointments, handles frequently asked questions, routes urgent calls to you, and sends automated SMS follow-ups. Fully bilingual in English and French. For Ontario healthcare clients, it is set up with PHIPA in mind: no health details are stored, and each clinic signs a data-handling agreement with us.",
         "features": [
           "Instant answer in a professional branded voice",
           "Live appointment booking with calendar sync",
@@ -168,7 +144,7 @@
           "Urgent call escalation to owner or on-call staff",
           "Automated post-call SMS follow-up",
           "Bilingual: English and French",
-          "PHIPA-compliant for medical & dental clients"
+          "Health-data safeguards and a signed data-handling agreement for clinics"
         ],
         "idealClient": "Dental & medical clinics, legal offices, restaurants, hair salons, HVAC & trades — any business that loses revenue when calls go unanswered.",
         "color": "primary"
@@ -270,7 +246,7 @@
       },
       {
         "title": "Trust",
-        "description": "We handle your customers' data with the same care you do. PIPEDA, Law 25, CASL, PHIPA — compliance is non-negotiable."
+        "description": "We handle your customers' data with the same care you do. We design every system around PIPEDA, Law 25, CASL and PHIPA, and we tell you plainly where your data goes."
       },
       {
         "title": "Results",
@@ -281,62 +257,62 @@
       "heading": "Proudly Serving Ontario & Québec",
       "ontario": {
         "title": "Ontario",
-        "description": "From Toronto and the GTA to Ottawa, Brampton, Mississauga and beyond — we serve Ontario's diverse SMB community with PIPEDA and PHIPA-compliant services."
+        "description": "From Toronto and the GTA to Ottawa, Brampton, Mississauga and beyond — we serve Ontario's diverse SMB community with privacy-first services designed around PIPEDA and PHIPA."
       },
       "quebec": {
         "title": "Québec",
-        "description": "Montréal, Québec City and regional markets — bilingual AI, Law 25 compliance, and Bill 96-ready French-first services for Québec's unique regulatory environment."
+        "description": "Montréal, Québec City and regional markets — bilingual AI and French-first services designed for Law 25 and Bill 96 for Québec's unique regulatory environment."
       }
     },
     "compliance": {
-      "heading": "Compliance You Can Count On",
-      "subheading": "We handle the regulatory complexity so you don't have to."
+      "heading": "Built Around Canadian Privacy Law",
+      "subheading": "These are the rules we design our systems and processes around."
     }
   },
   "caseStudiesPage": {
     "hero": {
-      "label": "Client Results",
-      "heading": "Real outcomes. Real businesses.",
-      "subheading": "Illustrative scenarios based on the challenges we solve across Ontario and Québec industries."
+      "label": "How It Works by Industry",
+      "heading": "What Dabrily would do for a business like yours.",
+      "subheading": "Illustrative examples of common problems in Ontario and Québec industries, and how we would set Dabrily up to solve them. These are not client results."
     },
     "filters": ["All", "Dental & Medical", "Restaurant", "Salon & Spa", "Legal", "HVAC & Trades"],
     "studies": [
       {
         "industry": "Dental & Medical",
         "province": "ON",
-        "problem": "A family dental clinic in Mississauga was losing 8–12 after-hours booking requests per week because calls went to voicemail. Staff couldn't keep up with callback requests the next morning.",
-        "solution": "Deployed AI Receptionist + Marketing Automation. Calls answered 24/7, appointments booked directly into the clinic's calendar. No-show rate addressed with automated reminders.",
-        "outcome": "42% increase in new patient bookings in 60 days",
+        "problem": "Example: a family dental clinic where after-hours booking requests go to voicemail, and staff struggle to return every call the next morning.",
+        "solution": "AI Receptionist + Marketing Automation. Calls are answered 24/7, callers get a booking link or a callback request is logged, and automated reminders reduce no-shows.",
+        "outcome": "Capture after-hours booking requests instead of losing them to voicemail",
         "services": ["AI Receptionist", "Marketing Automation"]
       },
       {
         "industry": "Restaurant",
         "province": "QC",
-        "problem": "A popular Montréal bistro had no consistent social media presence and was invisible on Google Maps. Weekend reservation calls were frequently missed during peak kitchen hours.",
-        "solution": "Deployed AI Receptionist + Social Media + SEO. French-language content strategy, Google Business Profile optimisation, and 24/7 call answering for reservations.",
-        "outcome": "Google ranking moved from page 4 to page 1 within 90 days",
+        "problem": "Example: a Montréal bistro that misses weekend reservation calls during peak kitchen hours and is hard to find on Google Maps.",
+        "solution": "AI Receptionist + Social Media + SEO. French-language content, Google Business Profile optimisation, and 24/7 call answering for reservations.",
+        "outcome": "Answer every reservation call and improve local search visibility",
         "services": ["AI Receptionist", "Social Media & Content", "SEO & Local Search"]
       },
       {
         "industry": "Salon & Spa",
         "province": "ON",
-        "problem": "A hair salon in Ottawa had a 35% no-show rate for appointments, was losing walk-in traffic to competitors with stronger local SEO, and relied entirely on word-of-mouth for new clients.",
-        "solution": "Deployed AI Receptionist + Marketing Automation + SEO. Automated appointment reminders, local citation building, and re-engagement campaigns for lapsed clients.",
-        "outcome": "No-show rate dropped from 35% to 11% in 45 days",
+        "problem": "Example: a hair salon with frequent no-shows that relies on word-of-mouth and loses new clients to competitors with stronger local search.",
+        "solution": "AI Receptionist + Marketing Automation + SEO. Automated appointment reminders, local citation building, and re-engagement campaigns for lapsed clients.",
+        "outcome": "Fewer no-shows and more new clients found through search",
         "services": ["AI Receptionist", "Marketing Automation", "SEO & Local Search"]
       },
       {
         "industry": "Legal",
         "province": "ON",
-        "problem": "A boutique immigration law office in Toronto was losing potential clients who called after 5pm or on weekends — roughly 30% of all inbound inquiries — and had no follow-up system for web form submissions.",
-        "solution": "Full Suite deployment. AI Receptionist for after-hours intake, Marketing Automation for lead nurture, and an SEO strategy targeting Toronto immigration law keywords.",
-        "outcome": "30% more qualified consultations booked per month",
+        "problem": "Example: an immigration law office that misses inquiries after 5pm and on weekends, with no follow-up system for web form submissions.",
+        "solution": "Full Suite. AI Receptionist for after-hours intake, Marketing Automation for lead follow-up, and an SEO strategy for local immigration law searches.",
+        "outcome": "Capture after-hours inquiries and follow up on every web lead",
         "services": ["AI Receptionist", "Marketing Automation", "SEO & Local Search", "Social Media & Content"]
       }
     ],
-    "disclaimer": "These scenarios are representative of the types of results Dabrily delivers. Specific outcomes vary by business, market, and service mix.",
+    "disclaimer": "These are illustrative examples, not results from real clients. Outcomes vary by business, market and service mix.",
     "cta": {
-      "heading": "Ready to write your own success story?",
+      "heading": "Want to see how this would work for you?",
       "button": "Book a Free Demo"
     }
   },
@@ -390,7 +366,7 @@
         },
         {
           "question": "Who will I be speaking with?",
-          "answer": "You'll speak directly with Ernest, Dabrily's founder, or a senior team member who understands your industry."
+          "answer": "You'll speak directly with Ernest, Dabrily's founder."
         },
         {
           "question": "Can the call be in French?",

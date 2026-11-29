@@ -74,13 +74,13 @@ export default function CaseStudiesPage() {
 
                     {/* Problem */}
                     <div className="mb-6">
-                      <h3 className="text-xs font-bold text-secondary uppercase tracking-wider mb-2">The Challenge</h3>
+                      <h3 className="text-xs font-bold text-secondary uppercase tracking-wider mb-2">{locale === 'fr' ? 'Situation type' : 'Typical situation'}</h3>
                       <p className="text-textSecondary leading-relaxed text-sm">{study.problem}</p>
                     </div>
 
                     {/* Solution */}
                     <div className="mb-6">
-                      <h3 className="text-xs font-bold text-primary uppercase tracking-wider mb-2">The Dabrily Solution</h3>
+                      <h3 className="text-xs font-bold text-primary uppercase tracking-wider mb-2">{locale === 'fr' ? 'Ce que Dabrily mettrait en place' : 'What Dabrily would set up'}</h3>
                       <p className="text-textSecondary leading-relaxed text-sm">{study.solution}</p>
                     </div>
 
@@ -90,7 +90,7 @@ export default function CaseStudiesPage() {
                         <TrendingUp size={18} className="text-accent" />
                       </div>
                       <div>
-                        <p className="text-xs text-textTertiary font-medium mb-0.5">Result</p>
+                        <p className="text-xs text-textTertiary font-medium mb-0.5">{locale === 'fr' ? 'Objectif' : 'Goal'}</p>
                         <p className="font-bold text-textPrimary">{study.outcome}</p>
                       </div>
                     </div>

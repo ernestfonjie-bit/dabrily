@@ -52,7 +52,7 @@ function PrivacyContentEn() {
 
       <h2>4. Cookies and Tracking Technologies</h2>
       <p>We use cookies and similar technologies to operate and improve our website. You may manage your cookie preferences through the consent banner on your first visit. See our <a href="/en/cookies">Cookie Policy</a> for full details.</p>
-      <p>We use Netlify Analytics, which is cookie-free and does not require consent under PIPEDA or Law 25.</p>
+      <p>We do not currently use analytics tools on this website. If you accept marketing cookies, the Meta Pixel measures visits from our Facebook and Instagram ads. We will update this policy before adding any other tracking tool.</p>
 
       <h2>5. How We Use Your Information</h2>
       <p>We use your personal information to:</p>
@@ -71,9 +71,12 @@ function PrivacyContentEn() {
       <p>We do not sell your personal information. We may disclose your information to:</p>
       <ul>
         <li><strong>Zoho Corporation</strong> — our CRM, forms, bookings, and email platform provider, acting as a service provider under our instructions</li>
+        <li><strong>Vercel Inc.</strong> — hosts this website; its servers may be located outside Canada</li>
+        <li><strong>Calendly</strong> and <strong>Web3Forms</strong> — process demo bookings and form submissions you send us</li>
+        <li><strong>Meta Platforms</strong> — only if you accept marketing cookies (Meta Pixel)</li>
         <li>Government authorities, where required by law</li>
       </ul>
-      <p>Zoho Corporation processes data in accordance with applicable privacy laws and our data processing agreements.</p>
+      <p>These providers process data under their own privacy terms and our instructions. Some may store or process information outside Canada or Québec.</p>
 
       <h2>8. Retention</h2>
       <p>We retain personal information only as long as necessary for the purposes described or as required by law. Lead and client records are retained for a maximum of 7 years for tax and legal compliance purposes. Upon request, records will be deleted within 30 days.</p>

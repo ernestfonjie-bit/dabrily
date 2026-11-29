@@ -1,7 +1,7 @@
 'use client'
 
 // PAYMENT STUB — hidden until NEXT_PUBLIC_PAYMENTS_ENABLED=true
-// To activate: set NEXT_PUBLIC_PAYMENTS_ENABLED=true in Netlify env vars
+// To activate: set NEXT_PUBLIC_PAYMENTS_ENABLED=true in Vercel environment variables
 // Then replace ZOHO_SUBSCRIPTIONS_URL with your actual Zoho Subscriptions embed URL
 
 const PAYMENTS_ENABLED = process.env.NEXT_PUBLIC_PAYMENTS_ENABLED === 'true'

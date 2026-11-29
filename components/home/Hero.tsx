@@ -7,7 +7,7 @@ import { motion, AnimatePresence, useReducedMotion } from 'framer-motion'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { useGSAP } from '@gsap/react'
-import { ArrowRight, Play, X, Phone, Check, Calendar, MessageSquare, Star } from 'lucide-react'
+import { ArrowRight, Play, X, Phone, Check, Calendar, MessageSquare } from 'lucide-react'
 
 gsap.registerPlugin(ScrollTrigger, useGSAP)
 
@@ -129,7 +129,10 @@ export default function Hero() {
                 transition={{ duration: 0.6, delay: 0.5 }}
                 className="flex flex-wrap items-center gap-4 mt-8"
               >
-                {['No credit card required', 'Free 20-min demo', 'PIPEDA & Law 25 compliant'].map(item => (
+                {(locale === 'fr'
+                  ? ['Démo gratuite de 20 min', 'Aucun engagement', 'Bilingue FR & EN']
+                  : ['Free 20-min demo', 'No commitment', 'Bilingual EN & FR']
+                ).map(item => (
                   <span key={item} className="flex items-center gap-1.5 text-textTertiary text-sm">
                     <Check size={14} className="text-accent" />
                     {item}
@@ -251,14 +254,6 @@ function PhoneIllustration() {
                   <p className="text-xs font-bold text-textPrimary">SMS sent</p>
                   <p className="text-xs text-textSecondary truncate">Confirmation + reminder</p>
                 </div>
-              </div>
-
-              {/* Review */}
-              <div className="flex items-center gap-1 justify-center pt-1">
-                {[1, 2, 3, 4, 5].map(s => (
-                  <Star key={s} size={12} className="text-gold fill-gold" />
-                ))}
-                <span className="text-xs text-textSecondary ml-1">4.9 avg rating</span>
               </div>
             </div>
           </div>

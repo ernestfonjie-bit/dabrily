@@ -29,7 +29,7 @@ export default function Footer() {
     { href: `/${locale}/cookies`, label: t('legal.2') },
   ]
 
-  const badges = [tc('pipeda'), tc('law25'), tc('casl'), tc('phipa')]
+  const badges = [tc('pipeda'), tc('law25'), tc('casl')]
 
   return (
     <footer className="bg-bgGray border-t border-border">

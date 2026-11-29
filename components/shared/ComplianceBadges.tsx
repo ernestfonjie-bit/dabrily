@@ -12,7 +12,6 @@ export default function ComplianceBadges({ className }: ComplianceBadgesProps) {
     t('pipeda'),
     t('law25'),
     t('casl'),
-    t('phipa'),
   ]
 
   return (
